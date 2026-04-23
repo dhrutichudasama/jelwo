@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JELWO | Luxury Jewelry Boutique</title>
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper CSS (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Font Awesome (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        beige: '#fdfbf7',
+                        gold: '#c5a059',
+                        dark: '#1a1a1a',
+                        lightText: '#666666',
+                        cream: '#f4efea',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    letterSpacing: {
+                        luxury: '2px',
+                    },
+                    boxShadow: {
+                        luxury: '0 10px 20px rgba(197, 160, 89, 0.2)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-slider,
+        .hero-slider .swiper-slide {
+            height: 100vh;
+        }
+
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <!-- BANNER SECTION -->
+    <section class="relative w-full h-[60px] md:h-[100px] lg:h-[150px] overflow-hidden">
+
+        <!-- Background Image -->
+        <img src="../assets/images/blog-banner.jpg" alt="Blog Banner"
+            class="absolute inset-0 w-full h-full object-cover">
+
+        <!-- Overlay (optional for readability) -->
+        <div class="absolute inset-0 bg-black/30"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 flex flex-col items-center justify-center h-full text-white text-center">
+            <p class="text-sm tracking-widest uppercase opacity-90">Home - REGISTER</p>
+            <h1 class="text-3xl md:text-4xl lg:text-5xl font-semibold mt-2">Register</h1>
+        </div>
+
+    </section>
+
+    <section class="bg-white py-16">
+        <div class="max-w-md mx-auto px-6">
+
+            <!-- Title -->
+            <h2 class="text-2xl font-semibold text-center mb-10">Create Account</h2>
+
+            <!-- Form -->
+            <form class="space-y-6">
+
+                <!-- First Name -->
+                <div>
+                    <input type="text" placeholder="First Name"
+                        class="w-full bg-transparent border-b border-gray-200 focus:border-[#c5a47e] outline-none py-2 text-sm placeholder-gray-400">
+                </div>
+                <!-- lastname -->
+                <div>
+                    <input type="text" placeholder="Last Name"
+                        class="w-full bg-transparent border-b border-gray-200 focus:border-[#c5a47e] outline-none py-2 text-sm placeholder-gray-400">
+                </div>
+
+                <!-- Email -->
+                <div>
+                    <input type="email" placeholder="Email Address"
+                        class="w-full bg-transparent border-b border-gray-200 focus:border-[#c5a47e] outline-none py-2 text-sm placeholder-gray-400">
+                </div>
+
+                <!-- Password -->
+                <div>
+                    <input type="password" placeholder="Password"
+                        class="w-full bg-transparent border-b border-gray-200 focus:border-[#c5a47e] outline-none py-2 text-sm placeholder-gray-400">
+                </div>
+
+                <!-- Terms Checkbox -->
+                <div class="flex items-start gap-2 text-sm text-gray-600">
+                    <input type="checkbox" class="mt-1 accent-[#c5a47e]">
+                    <p>
+                        I agree to the
+                        <a href="#" class="text-[#c5a47e] hover:underline">Terms & Conditions</a>
+                    </p>
+                </div>
+
+                <!-- Register Button -->
+                <button type="submit"
+                    class="w-full bg-[#c5a47e] text-white py-3 text-sm tracking-wide hover:bg-black transition-all duration-300 rounded-full">
+                    REGISTER
+                </button>
+
+                <!-- Sign In -->
+                <p class="text-center text-sm text-gray-600">
+                    Already have an account?
+                    <a href="../pages/login.html" class="text-[#c5a47e] hover:underline">Sign In</a>
+                </p>
+
+            </form>
+        </div>
+    </section>
+
+
+    <div id="footer"></div>
+
+    <!-- Custom Scripts -->
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/include.js"></script>
+    <script>
+        initIncludes('..');
+    </script>
+</body>
+
+</html>

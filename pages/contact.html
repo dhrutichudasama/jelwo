@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JELWO | Luxury Jewelry Boutique</title>
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper CSS (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Font Awesome (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        beige: '#fdfbf7',
+                        gold: '#c5a059',
+                        dark: '#1a1a1a',
+                        lightText: '#666666',
+                        cream: '#f4efea',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    letterSpacing: {
+                        luxury: '2px',
+                    },
+                    boxShadow: {
+                        luxury: '0 10px 20px rgba(197, 160, 89, 0.2)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-slider,
+        .hero-slider .swiper-slide {
+            height: 100vh;
+        }
+
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <!-- BANNER SECTION -->
+    <section class="relative w-full h-[60px] md:h-[100px] lg:h-[150px] overflow-hidden">
+
+        <!-- Background Image -->
+        <img src="../assets/images/blog-banner.jpg" alt="Blog Banner"
+            class="absolute inset-0 w-full h-full object-cover">
+
+        <!-- Overlay (optional for readability) -->
+        <div class="absolute inset-0 bg-black/30"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 flex flex-col items-center justify-center h-full text-white text-center">
+            <p class="text-sm tracking-widest uppercase opacity-90">Home - CONTACT US</p>
+            <h1 class="text-3xl md:text-4xl lg:text-5xl font-semibold mt-2">Contact Us</h1>
+        </div>
+
+    </section>
+
+    <!-- section1 -->
+    <section>
+        <div class="mt-10 py-10 px-10 mb-10 grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="flex flex-col items-center text-center space-y-4">
+                <div class="w-16 h-16 bg-cream rounded-full flex items-center justify-center text-gold">
+                    <i data-lucide="map-pin" class="w-8 h-8"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-dark text-lg mb-1 uppercase tracking-wider">Store Location</h4>
+                    <p class="text-sm text-lightText">14 Ringe lane, las vegas, nv, 89156 united states</p>
+                </div>
+            </div>
+            <div class="flex flex-col items-center text-center space-y-4">
+                <div class="w-16 h-16 bg-cream rounded-full flex items-center justify-center text-gold">
+                    <i data-lucide="phone" class="w-8 h-8"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-dark text-lg mb-1 uppercase tracking-wider">Contact Call</h4>
+                    <p class="text-sm text-lightText">+1 234 567 890</p>
+                </div>
+            </div>
+            <div class="flex flex-col items-center text-center space-y-4">
+                <div class="w-16 h-16 bg-cream rounded-full flex items-center justify-center text-gold">
+                    <i data-lucide="mail" class="w-8 h-8"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-dark text-lg mb-1 uppercase tracking-wider">Contact Email</h4>
+                    <p class="text-sm text-lightText">demo@support.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOP BANNER -->
+    <section class="relative">
+        <img src="../assets/images/contact1.webp" class="w-full h-[320px] md:h-[400px] object-cover">
+
+        <!-- OVERLAY CARD -->
+        <div
+            class="max-w-[1200px] mx-auto bg-white shadow-lg absolute left-1/2 -translate-x-1/2 -bottom-40 w-[95%] md:w-full p-10">
+
+            <h2 class="text-center text-3xl md:text-4xl font-medium mb-10 text-gray-800">
+                Get in touch
+            </h2>
+
+            <!-- FLAGS GRID -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center relative">
+
+                <!-- ITEM -->
+                <div>
+                    <img src="../assets/images/flag1.avif" class="mx-auto w-10 mb-4">
+                    <p class="text-sm text-gray-500 leading-6">
+                        27 Eden walk eden centre orchard view, paris, France
+                    </p>
+                    <p class="mt-3 text-sm text-gray-700">+91 123 456 7890</p>
+                    <p class="text-sm text-gray-500">support@store.com</p>
+                    <p class="mt-3 text-[#c5a47e] font-medium">France</p>
+                </div>
+
+                <div>
+                    <img src="../assets/images/flag2.webp" class="mx-auto w-10 mb-4">
+                    <p class="text-sm text-gray-500 leading-6">
+                        523 North stockport road bridge, toronto, Canada
+                    </p>
+                    <p class="mt-3 text-sm text-gray-700">+91 123 456 7890</p>
+                    <p class="text-sm text-gray-500">support@store.com</p>
+                    <p class="mt-3 text-[#c5a47e] font-medium">Canada</p>
+                </div>
+
+                <div>
+                    <img src="../assets/images/flag3.webp" class="mx-auto w-10 mb-4">
+                    <p class="text-sm text-gray-500 leading-6">
+                        048 Holburn street 20th floor camberley, England
+                    </p>
+                    <p class="mt-3 text-sm text-gray-700">+91 123 456 7890</p>
+                    <p class="text-sm text-gray-500">support@store.com</p>
+                    <p class="mt-3 text-[#c5a47e] font-medium">England</p>
+                </div>
+
+                <div>
+                    <img src="../assets/images/flag4.avif" class="mx-auto w-10 mb-4">
+                    <p class="text-sm text-gray-500 leading-6">
+                        425 Broadway, 20th floor pharchard view, London
+                    </p>
+                    <p class="mt-3 text-sm text-gray-700">+91 123 456 7890</p>
+                    <p class="text-sm text-gray-500">support@store.com</p>
+                    <p class="mt-3 text-[#c5a47e] font-medium">London</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SPACING (important for overlap) -->
+    <div class="h-52 md:h-64"></div>
+
+    <!-- CONTACT FORM SECTION -->
+    <section class="bg-[#f5f3f1] py-16">
+        <div class="max-w-[1200px] mx-auto px-6">
+
+            <h2 class="text-center text-3xl md:text-4xl font-medium mb-12 text-gray-800">
+                Keep in touch with us
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-10">
+
+                <!-- LEFT -->
+                <div class="space-y-4">
+                    <input type="text" placeholder="Your full name" class="w-full px-4 py-3 bg-white outline-none">
+
+                    <input type="email" placeholder="Your email address" class="w-full px-4 py-3 bg-white outline-none">
+
+                    <input type="text" placeholder="Your mobile number" class="w-full px-4 py-3 bg-white outline-none">
+
+                    <div class="flex items-start gap-2 mt-4 text-sm text-gray-600">
+                        <input type="checkbox" class="mt-1">
+                        <p>
+                            I accept the terms & conditions and I understand that my data
+                            will be hold securely in accordance with the privacy policy.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- RIGHT -->
+                <div>
+                    <textarea placeholder="Your message here..."
+                        class="w-full h-full min-h-[160px] px-4 py-3 bg-white outline-none"></textarea>
+
+                    <button class="mt-6 bg-[#a67c5b] text-white px-8 py-3 rounded-full hover:bg-[#8d6a4f] transition">
+                        SEND MESSAGE
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BOTTOM CONTACT SECTION -->
+    <section class="py-16">
+        <div class="max-w-[1200px] mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+            <!-- IMAGE -->
+            <div>
+                <img src="../assets/images/contact2.webp" class="w-full h-[400px] object-cover">
+            </div>
+
+            <!-- CONTENT -->
+            <div>
+                <p class="text-sm text-[#c5a47e] mb-2 uppercase">
+                    WE’D LOVE TO HEAR FROM YOU
+                </p>
+
+                <h2 class="text-3xl md:text-4xl font-medium mb-8">
+                    Contact us
+                </h2>
+
+                <div class="space-y-6 text-gray-600">
+
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-location-dot mt-1"></i>
+                        <div>
+                            <p class="font-medium text-black">ADDRESS</p>
+                            <p>70 Washington square south new york, NY 10012, united states</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-phone mt-1"></i>
+                        <div>
+                            <p class="font-medium text-black">PHONE</p>
+                            <p>+1 234 567 8910</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-envelope mt-1"></i>
+                        <div>
+                            <p class="font-medium text-black">EMAIL</p>
+                            <p>info@yourdomain.com</p>
+                        </div>
+                    </div>
+
+                    <!-- SOCIAL -->
+                    <div class="flex gap-4 mt-4 text-lg">
+                        <i class="fa-brands fa-facebook-f cursor-pointer"></i>
+                        <i class="fa-brands fa-x-twitter cursor-pointer"></i>
+                        <i class="fa-brands fa-instagram cursor-pointer"></i>
+                        <i class="fa-brands fa-pinterest cursor-pointer"></i>
+                        <i class="fa-brands fa-youtube cursor-pointer"></i>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div id="footer"></div>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollTopBtn" class="fixed bottom-6 right-6 w-10 h-10 bg-white text-black shadow-md 
+           flex items-center justify-center opacity-0 invisible 
+           transition-all duration-300 hover:bg-[#c5a47e] hover:text-white z-50">
+
+        <i class="fa-solid fa-arrow-up text-sm"></i>
+    </button>
+
+    <!-- Custom Scripts -->
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/include.js"></script>
+    <script>
+        initIncludes('..');
+    </script>
+</body>
+
+</html>

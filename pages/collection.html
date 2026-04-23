@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JELWO | Collection</title>
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        beige: '#fdfbf7',
+                        gold: '#c5a059',
+                        dark: '#1a1a1a',
+                        lightText: '#666666',
+                        cream: '#f4efea',
+                        accent: '#A77F66',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #A77F66;
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #8e6b56;
+        }
+
+        /* Price Range Slider Styling */
+        input[type='range']::-webkit-slider-runnable-track {
+            background: #e5e7eb;
+            height: 4px;
+            border-radius: 2px;
+        }
+        input[type='range']::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 16px;
+            width: 16px;
+            border-radius: 50%;
+            background: #A77F66;
+            cursor: pointer;
+            margin-top: -6px;
+            border: 2px solid white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+    <div id="header"></div>
+
+    <main class="max-w-[1440px] mx-auto px-4 md:px-8 py-10 md:py-16">
+        <div class="grid grid-cols-12 gap-8 md:gap-12">
+            
+            <!-- SIDEBAR (Left) -->
+            <aside class="col-span-12 lg:col-span-3 space-y-10 lg:sticky lg:top-24 h-fit max-h-[calc(100vh-100px)] overflow-y-auto custom-scrollbar pr-4">
+                
+                <!-- Categories -->
+                <div>
+                    <h3 class="text-lg font-serif font-semibold mb-6 border-b border-gray-100 pb-3">Categories</h3>
+                    <ul class="space-y-4 text-sm text-gray-600">
+                        <li class="flex justify-between items-center group cursor-pointer hover:text-accent transition-colors active-category" data-filter-type="all">
+                            <span>All Products</span>
+                            <span class="text-xs text-gray-400 group-hover:text-accent">(48)</span>
+                        </li>
+                        <li class="flex justify-between items-center group cursor-pointer hover:text-accent transition-colors" data-filter-type="Necklace">
+                            <span>Necklace</span>
+                            <span class="text-xs text-gray-400 group-hover:text-accent">(12)</span>
+                        </li>
+                        <li class="flex justify-between items-center group cursor-pointer hover:text-accent transition-colors" data-filter-type="Earrings">
+                            <span>Earrings</span>
+                            <span class="text-xs text-gray-400 group-hover:text-accent">(12)</span>
+                        </li>
+                        <li class="flex justify-between items-center group cursor-pointer hover:text-accent transition-colors" data-filter-type="Rings">
+                            <span>Rings</span>
+                            <span class="text-xs text-gray-400 group-hover:text-accent">(8)</span>
+                        </li>
+                        <li class="flex justify-between items-center group cursor-pointer hover:text-accent transition-colors" data-filter-type="Bracelets">
+                            <span>Bracelets</span>
+                            <span class="text-xs text-gray-400 group-hover:text-accent">(12)</span>
+                        </li>
+                        <li class="flex justify-between items-center group cursor-pointer hover:text-accent transition-colors" data-filter-type="Bangles">
+                            <span>Bangles</span>
+                            <span class="text-xs text-gray-400 group-hover:text-accent">(12)</span>
+                        </li>
+                        <li class="flex justify-between items-center group cursor-pointer hover:text-accent transition-colors" data-filter-type="Trending">
+                            <span>Trending product</span>
+                            <span class="text-xs text-gray-400 group-hover:text-accent">(12)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Filter: Availability -->
+                <div>
+                    <h3 class="text-lg font-serif font-semibold mb-6 border-b border-gray-100 pb-3 flex justify-between items-center">
+                        Filter
+                        <button id="resetFilters" class="text-[10px] uppercase tracking-widest text-accent hover:underline">Reset</button>
+                    </h3>
+                    
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">Availability</h4>
+                            <div class="space-y-3">
+                                <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+                                    <input type="checkbox" id="stockIn" class="stock-filter w-4 h-4 rounded border-gray-300 text-accent focus:ring-accent">
+                                    <span>In stock</span>
+                                </label>
+                                <label class="flex items-center gap-3 text-sm text-gray-600 cursor-pointer">
+                                    <input type="checkbox" id="stockOut" class="stock-filter w-4 h-4 rounded border-gray-300 text-accent focus:ring-accent">
+                                    <span>Out of stock</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Price Filter -->
+                        <div>
+                            <div class="flex justify-between items-center mb-4">
+                                <h4 class="text-xs font-bold uppercase tracking-widest text-gray-400">Price</h4>
+                                <span class="text-xs text-gray-400" id="maxPriceDisplay">Max: $40</span>
+                            </div>
+                            <input type="range" id="priceRange" min="0" max="40" value="40" class="w-full accent-accent">
+                            <div class="flex justify-between mt-3 text-xs text-gray-500">
+                                <div class="flex items-center gap-1 border border-gray-200 px-3 py-1.5 rounded">
+                                    <span>$</span><input type="number" id="minPriceInput" value="0" class="w-12 outline-none bg-transparent">
+                                </div>
+                                <span class="pt-1">to</span>
+                                <div class="flex items-center gap-1 border border-gray-200 px-3 py-1.5 rounded">
+                                    <span>$</span><input type="number" id="maxPriceInput" value="40" class="w-12 outline-none bg-transparent">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Color Filter -->
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">Color</h4>
+                            <div class="flex flex-wrap gap-3">
+                                <button class="color-btn w-6 h-6 rounded-full bg-[#f5f5dc] border border-gray-200 ring-offset-2 ring-accent hover:ring-1 transition-all" title="Beige" data-color="beige"></button>
+                                <button class="color-btn w-6 h-6 rounded-full bg-[#cd7f32] ring-offset-2 ring-accent hover:ring-1 transition-all" title="Bronze" data-color="bronze"></button>
+                                <button class="color-btn w-6 h-6 rounded-full bg-[#a52a2a] ring-offset-2 ring-accent hover:ring-1 transition-all" title="Brown" data-color="brown"></button>
+                                <button class="color-btn w-6 h-6 rounded-full bg-[#ffd700] ring-offset-2 ring-accent hover:ring-1 transition-all" title="Gold" data-color="gold"></button>
+                                <button class="color-btn w-6 h-6 rounded-full bg-[#ffa500] ring-offset-2 ring-accent hover:ring-1 transition-all" title="Orange" data-color="orange"></button>
+                                <button class="color-btn w-6 h-6 rounded-full bg-[#c0c0c0] ring-offset-2 ring-accent hover:ring-1 transition-all" title="Silver" data-color="silver"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Product -->
+                <div>
+                    <h3 class="text-lg font-serif font-semibold mb-6 border-b border-gray-100 pb-3">Special product</h3>
+                    <div class="space-y-6">
+                        <div class="flex gap-4 group cursor-pointer">
+                            <div class="w-20 h-20 bg-gray-50 overflow-hidden flex-shrink-0">
+                                <img src="../assets/images/product-1.webp" class="w-full h-full object-contain group-hover:scale-110 transition-transform">
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-medium text-gray-800 line-clamp-1 mb-1">Gemstone chain bracelet</h4>
+                                <p class="text-accent font-bold">$17.00</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 group cursor-pointer">
+                            <div class="w-20 h-20 bg-gray-50 rounded overflow-hidden flex-shrink-0">
+                                <img src="../assets/images/product-2.webp" class="w-full h-full object-contain group-hover:scale-110 transition-transform">
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-medium text-gray-800 line-clamp-1 mb-1">Cluster diamond ring</h4>
+                                <p class="text-accent font-bold">$26.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar Banner -->
+                <div class="relative overflow-hidden group">
+                    <img src="../assets/images/collection-side-banner.webp" class="w-full h-auto transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/20 flex flex-col items-center justify-center text-white p-6 text-center">
+                        <span class="text-xs tracking-[4px] uppercase mb-2">30% OFF</span>
+                        <h4 class="text-2xl font-serif mb-4">Gold for every event</h4>
+                        <button class="px-6 py-2 border border-white text-xs tracking-widest hover:bg-white hover:text-black transition-all">SHOP NOW</button>
+                    </div>
+                </div>
+
+            </aside>
+
+            <!-- MAIN CONTENT (Right) -->
+            <div class="col-span-12 lg:col-span-9">
+                
+                <!-- Main Banner -->
+                <div class="relative overflow-hidden mb-12 group">
+                    <img src="../assets/images/collection-banner.webp" class="w-full h-[150px] md:h-[250px] object-cover transition-transform duration-[2s] group-hover:scale-105">
+                </div>
+
+                <!-- Description & Toolbar -->
+                <div class="mb-10">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8 border-b border-gray-100 pb-8">
+                        <div>
+                            <h2 class="text-2xl font-serif text-gray-900 mb-2" id="collectionTitle">All Products</h2>
+                            <p class="text-sm text-gray-500">Showing <span id="productCount">0</span> products</p>
+                        </div>
+                        <div class="flex items-center gap-6">
+                            <!-- View Toggles -->
+                            <div class="flex items-center gap-3 border-r border-gray-200 pr-6">
+                                <button class="w-8 h-8 flex items-center justify-center text-accent bg-accent/10 rounded" title="Grid View">
+                                    <i class="fa-solid fa-table-cells"></i>
+                                </button>
+                                <button class="w-8 h-8 flex items-center justify-center text-gray-400 hover:text-accent transition" title="List View">
+                                    <i class="fa-solid fa-list"></i>
+                                </button>
+                            </div>
+                            <!-- Sort -->
+                            <div class="flex items-center gap-3">
+                                <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">Sort by:</span>
+                                <select id="sortDropdown" class="text-sm font-medium outline-none cursor-pointer bg-transparent">
+                                    <option value="featured">Best selling</option>
+                                    <option value="newest">Newest</option>
+                                    <option value="price-low">Price: Low to High</option>
+                                    <option value="price-high">Price: High to Low</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Grid -->
+                <div id="collectionGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+                    <!-- Products will be injected here via JS -->
+                </div>
+
+                <!-- Pagination (Placeholder) -->
+                <div class="mt-20 flex justify-center items-center gap-4">
+                    <button class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-200 text-gray-400 cursor-not-allowed">
+                        <i class="fa-solid fa-chevron-left text-xs"></i>
+                    </button>
+                    <span class="w-10 h-10 flex items-center justify-center rounded-full bg-accent text-white text-sm font-bold shadow-luxury">1</span>
+                    <button class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-200 text-gray-600 hover:border-accent hover:text-accent transition">2</button>
+                    <button class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-200 text-gray-600 hover:border-accent hover:text-accent transition">
+                        <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <div id="footer"></div>
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/cart.js"></script>
+    <script src="../assets/js/include.js"></script>
+    <script>
+        initIncludes('..');
+
+        // PRODUCT DATASET
+        const products = [
+            { id: 1, name: "Simple Pearl Earrings", price: 15.00, oldPrice: 20.00, image: "../assets/images/product-1.webp", type: "Earrings", tag: "25% OFF", color: "beige", inStock: true },
+            { id: 2, name: "Gold Nose Pin", price: 12.00, oldPrice: null, image: "../assets/images/product-2.webp", type: "Necklace", tag: null, color: "gold", inStock: true },
+            { id: 3, name: "Glitter Diamond Ring", price: 10.00, oldPrice: 18.00, image: "../assets/images/product-3.webp", type: "Rings", tag: "45% OFF", color: "silver", inStock: true },
+            { id: 4, name: "Gemstone Jhumkas", price: 18.00, oldPrice: 50.00, image: "../assets/images/product-4.webp", type: "Earrings", tag: "64% OFF", color: "gold", inStock: false },
+            { id: 5, name: "Gemstone Chain Bracelet", price: 17.00, oldPrice: 39.00, image: "../assets/images/product-5.webp", type: "Bracelets", tag: "56% OFF", color: "bronze", inStock: true },
+            { id: 6, name: "Framed Gold Pendant", price: 22.00, oldPrice: null, image: "../assets/images/product-1.webp", type: "Necklace", tag: null, color: "gold", inStock: true },
+            { id: 7, name: "Flora Diamond Bangle", price: 28.00, oldPrice: null, image: "../assets/images/product-7.webp", type: "Bangles", tag: null, color: "silver", inStock: true },
+            { id: 8, name: "Drop Gold Earrings", price: 14.00, oldPrice: 44.00, image: "../assets/images/product-8.webp", type: "Earrings", tag: "68% OFF", color: "gold", inStock: true },
+            { id: 9, name: "Cluster Diamond Ring", price: 12.00, oldPrice: 25.00, image: "../assets/images/product-9.webp", type: "Rings", tag: "52% OFF", color: "silver", inStock: true },
+            { id: 10, name: "Chic Diamond Ring", price: 22.00, oldPrice: 40.00, image: "../assets/images/product-1.webp", type: "Rings", tag: "45% OFF", color: "gold", inStock: true },
+            { id: 11, name: "Blossom Diamond Bangle", price: 28.00, oldPrice: 35.00, image: "../assets/images/product-2.webp", type: "Bangles", tag: "20% OFF", color: "silver", inStock: true },
+            { id: 12, name: "Pearl Drop Pendant", price: 32.00, oldPrice: null, image: "../assets/images/product-3.webp", type: "Necklace", tag: null, color: "beige", inStock: true },
+        ];
+
+        let filteredProducts = [...products];
+
+        // RENDER PRODUCTS
+        function renderProducts(items) {
+            const grid = document.getElementById('collectionGrid');
+            const countEl = document.getElementById('productCount');
+            
+            countEl.textContent = items.length;
+            
+            if (items.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full py-20 text-center">
+                        <i class="fa-solid fa-magnifying-glass text-5xl text-gray-100 mb-4"></i>
+                        <h3 class="text-xl font-serif text-gray-400">No products found matching your filters</h3>
+                        <button onclick="resetAllFilters()" class="mt-6 text-accent underline">Clear all filters</button>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = items.map(p => `
+                <div class="group/card text-center"
+                     data-id="${p.id}"
+                     data-name="${p.name}"
+                     data-price="${p.price}"
+                     data-image="${p.image}">
+                    
+                    <div class="bg-[#F8F8F8] p-8 md:p-10 relative overflow-hidden transition-all duration-500 rounded-sm">
+                        ${p.tag ? `<span class="absolute top-4 left-4 bg-accent text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">${p.tag}</span>` : ''}
+                        
+                        <img src="${p.image}" class="w-full h-[200px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                        
+                        <!-- Hover Actions -->
+                        <div class="absolute inset-0 bg-black/5 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-3">
+                            <button class="w-10 h-10 rounded-full bg-white text-gray-800 flex items-center justify-center hover:bg-accent hover:text-white transition-all shadow-md">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                            <button class="w-10 h-10 rounded-full bg-white text-gray-800 flex items-center justify-center hover:bg-accent hover:text-white transition-all shadow-md">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Countdown Timer -->
+                    <div class="countdown-timer mt-[-24px] relative z-20 bg-white shadow-luxury inline-flex divide-x divide-gray-50 py-2 px-4 text-center rounded-md border border-gray-50">
+                        <div class="px-2"><span class="block text-xs font-bold">1590</span><span class="text-[8px] uppercase text-gray-400">Day</span></div>
+                        <div class="px-2"><span class="block text-xs font-bold">00</span><span class="text-[8px] uppercase text-gray-400">Hrs</span></div>
+                        <div class="px-2"><span class="block text-xs font-bold">35</span><span class="text-[8px] uppercase text-gray-400">Min</span></div>
+                        <div class="px-2"><span class="block text-xs font-bold">34</span><span class="text-[8px] uppercase text-gray-400">Sec</span></div>
+                    </div>
+
+                    <div class="mt-6 px-2">
+                        <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-1 font-bold">JEWELRY</p>
+                        <h3 class="text-base text-gray-800 font-medium hover:text-accent transition-colors cursor-pointer mb-2 leading-tight">${p.name}</h3>
+                        <div class="flex items-center justify-center gap-3">
+                            ${p.oldPrice ? `<span class="text-xs text-gray-300 line-through font-light">$${p.oldPrice.toFixed(2)}</span>` : ''}
+                            <span class="text-sm text-accent font-bold">$${p.price.toFixed(2)}</span>
+                        </div>
+                        
+                        <button class="add-to-cart-btn mt-4 text-gray-400 text-xs font-bold tracking-widest uppercase hover:text-accent transition-all group-hover/card:text-accent">
+                            <span class="border-b border-transparent group-hover/card:border-accent">Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // FILTER LOGIC
+        const priceRange = document.getElementById('priceRange');
+        const minPriceInput = document.getElementById('minPriceInput');
+        const maxPriceInput = document.getElementById('maxPriceInput');
+        const maxPriceDisplay = document.getElementById('maxPriceDisplay');
+        const sortDropdown = document.getElementById('sortDropdown');
+        const stockFilters = document.querySelectorAll('.stock-filter');
+        const colorBtns = document.querySelectorAll('.color-btn');
+        let selectedColors = [];
+
+        function applyFilters() {
+            const min = parseFloat(minPriceInput.value) || 0;
+            const max = parseFloat(maxPriceInput.value) || 40;
+            const type = document.querySelector('[data-filter-type].text-accent')?.dataset.filterType || 'all';
+            
+            const stockInChecked = document.getElementById('stockIn').checked;
+            const stockOutChecked = document.getElementById('stockOut').checked;
+
+            filteredProducts = products.filter(p => {
+                const matchesPrice = p.price >= min && p.price <= max;
+                const matchesType = type === 'all' || p.type === type;
+                
+                let matchesStock = true;
+                if (stockInChecked) matchesStock = p.inStock === true;
+                if (stockOutChecked) matchesStock = p.inStock === false;
+
+                const matchesColor = selectedColors.length === 0 || selectedColors.includes(p.color);
+
+                return matchesPrice && matchesType && matchesStock && matchesColor;
+            });
+
+            applySort();
+        }
+
+        function applySort() {
+            const sort = sortDropdown.value;
+            if (sort === 'price-low') filteredProducts.sort((a, b) => a.price - b.price);
+            if (sort === 'price-high') filteredProducts.sort((a, b) => b.price - a.price);
+            if (sort === 'newest') filteredProducts.sort((a, b) => b.id - a.id);
+            
+            renderProducts(filteredProducts);
+        }
+
+        // Category Click Handling
+        document.querySelectorAll('[data-filter-type]').forEach(li => {
+            li.onclick = () => {
+                document.querySelectorAll('[data-filter-type]').forEach(el => {
+                    el.classList.remove('text-accent', 'font-bold');
+                    el.classList.add('text-gray-600');
+                });
+                li.classList.add('text-accent', 'font-bold');
+                li.classList.remove('text-gray-600');
+                document.getElementById('collectionTitle').textContent = li.querySelector('span').textContent;
+                applyFilters();
+            };
+        });
+
+        // Price Inputs Handling
+        [priceRange, minPriceInput, maxPriceInput].forEach(el => {
+            el.oninput = (e) => {
+                if (e.target.id === 'priceRange') {
+                    maxPriceInput.value = e.target.value;
+                } else if (e.target.id === 'maxPriceInput') {
+                    priceRange.value = e.target.value;
+                }
+                maxPriceDisplay.textContent = `Max: $${maxPriceInput.value}`;
+                applyFilters();
+            };
+        });
+
+        // Stock Filter Handling (Mutually Exclusive)
+        stockFilters.forEach(checkbox => {
+            checkbox.onchange = (e) => {
+                if (e.target.checked) {
+                    stockFilters.forEach(cb => {
+                        if (cb !== e.target) cb.checked = false;
+                    });
+                }
+                applyFilters();
+            };
+        });
+
+        // Color Filter Handling (Multiple Selection)
+        colorBtns.forEach(btn => {
+            btn.onclick = () => {
+                const color = btn.dataset.color;
+                if (selectedColors.includes(color)) {
+                    selectedColors = selectedColors.filter(c => c !== color);
+                    btn.classList.remove('ring-2');
+                } else {
+                    selectedColors.push(color);
+                    btn.classList.add('ring-2');
+                }
+                applyFilters();
+            };
+        });
+
+        sortDropdown.onchange = applySort;
+
+        function resetAllFilters() {
+            minPriceInput.value = 0;
+            maxPriceInput.value = 40;
+            priceRange.value = 40;
+            maxPriceDisplay.textContent = `Max: $40`;
+            
+            stockFilters.forEach(cb => cb.checked = false);
+            
+            selectedColors = [];
+            colorBtns.forEach(btn => btn.classList.remove('ring-2'));
+
+            document.querySelectorAll('[data-filter-type]').forEach(el => {
+                el.classList.remove('text-accent', 'font-bold');
+                el.classList.add('text-gray-600');
+            });
+            const allBtn = document.querySelector('[data-filter-type="all"]');
+            allBtn.classList.add('text-accent', 'font-bold');
+            allBtn.classList.remove('text-gray-600');
+            document.getElementById('collectionTitle').textContent = "All Products";
+            applyFilters();
+        }
+
+        document.getElementById('resetFilters').onclick = resetAllFilters;
+
+        // INITIAL RENDER
+        renderProducts(products);
+
+    </script>
+</body>
+
+</html>

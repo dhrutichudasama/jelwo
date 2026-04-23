@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JELWO | My Wishlist</title>
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper CSS (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Font Awesome (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        beige: '#fdfbf7',
+                        gold: '#c5a059',
+                        dark: '#1a1a1a',
+                        lightText: '#666666',
+                        cream: '#f4efea',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    letterSpacing: {
+                        luxury: '2px',
+                    },
+                    boxShadow: {
+                        luxury: '0 10px 20px rgba(197, 160, 89, 0.2)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-beige">
+    <div id="header"></div>
+
+    <!-- BANNER SECTION -->
+    <section class="relative w-full h-[150px] md:h-[200px] overflow-hidden flex items-center justify-center">
+        <!-- Background Image -->
+        <img src="../assets/images/blog-banner.jpg" alt="Wishlist Banner"
+            class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/40"></div>
+        
+        <!-- Content -->
+        <div class="relative z-10 text-white text-center">
+            <p class="text-xs tracking-[4px] uppercase mb-2">Luxury Jewelry</p>
+            <h1 class="text-4xl md:text-5xl font-serif">My Wishlist</h1>
+        </div>
+    </section>
+
+    <!-- WISHLIST SECTION -->
+    <section class="bg-white py-16 md:py-24 overflow-hidden">
+        <div class="max-w-[1400px] mx-auto px-4 md:px-8">
+            
+            <!-- Section Title -->
+            <h2 class="text-center text-3xl md:text-5xl font-serif text-gray-900 mb-12 md:mb-16">
+                Your Favorites
+            </h2>
+
+            <!-- Wishlist Grid -->
+            <div id="wishlist-container" class="flex flex-wrap -mx-3 md:-mx-4">
+                <!-- Wishlist items will be rendered here via JS with exact same structure as index.html -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="wishlist-empty" class="hidden flex flex-col items-center justify-center py-20 text-center">
+                <div class="w-24 h-24 bg-beige rounded-full flex items-center justify-center shadow-sm mb-6">
+                    <i class="fa-regular fa-heart text-4xl text-gray-300"></i>
+                </div>
+                <h3 class="text-2xl font-serif text-gray-800 mb-3">Your wishlist is empty</h3>
+                <p class="text-gray-500 max-w-md mb-10 leading-relaxed">
+                    It seems you haven't added any jewelry to your wishlist yet. 
+                    Start exploring our collection and save your favorites!
+                </p>
+                <a href="../index.html" class="bg-dark text-white px-10 py-4 rounded-full text-sm tracking-[2px] hover:bg-gold transition-all duration-300 shadow-lg">
+                    DISCOVER COLLECTIONS
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer"></div>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollTopBtn" class="fixed bottom-6 right-6 w-10 h-10 bg-white text-black shadow-md 
+           flex items-center justify-center opacity-0 invisible 
+           transition-all duration-300 hover:bg-[#c5a47e] hover:text-white z-50">
+        <i class="fa-solid fa-arrow-up text-sm"></i>
+    </button>
+
+    <!-- Custom Scripts -->
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/wishlist.js"></script>
+    <script src="../assets/js/include.js"></script>
+    <script>
+        initIncludes('..');
+    </script>
+</body>
+
+</html>

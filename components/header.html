@@ -1,0 +1,897 @@
+<!-- STICKY HEADER (Duplicate for scroll effect) -->
+<header
+    class="sticky-header main-header fixed top-0 left-0 w-full z-[1000] bg-beige/95 backdrop-blur-[10px] shadow-[0_4px_20px_rgba(0,0,0,0.03)] transition-all duration-300 -translate-y-full">
+    <nav class="w-full bg-white border-b border-gray-200 relative">
+        <div class="max-w-[1400px] mx-auto px-4 md:px-6 py-5 
+                flex items-center justify-between">
+
+            <!-- Mobile Menu Button (Extreme Left) -->
+            <button
+                class="mobile-menu-toggle max-[1019px]:flex hidden text-2xl text-gray-700 z-[2001] transition-all duration-300">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Left: Phone (Hidden on small mobile, shown on md, but pushed by menu button) -->
+            <div class="hidden md:flex items-center gap-2 text-sm text-gray-700">
+                <i class="fa-solid fa-phone text-[#c5a47e]"></i>
+                <span class="font-medium">(220) 123 456 7890</span>
+            </div>
+
+            <!-- Center Menu -->
+            <ul class="hidden min-[1020px]:flex items-center gap-10 
+                   text-[13px] font-semibold tracking-[1px] text-gray-800">
+
+                <li class="group">
+                    <a href="{{BASE_URL}}/index.html"
+                        class="flex items-center gap-1 hover:text-[#c5a47e] transition-colors">
+                        HOME
+                        <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                    </a>
+
+                    <!-- FULL WIDTH Mega Menu -->
+                    <div class="absolute left-1/2 -translate-x-1/2 w-screen top-full bg-white shadow-xl 
+                            opacity-0 invisible group-hover:opacity-100 
+                            group-hover:visible transition-all duration-300 z-50 py-8 overflow-hidden">
+
+                        <!-- Inner Container (important for alignment) -->
+                        <div class="max-w-[1400px] mx-auto px-6">
+                            <div class="grid grid-cols-6 gap-8">
+
+                                <!-- Item -->
+                                <a href="{{BASE_URL}}/index.html" class="group text-center">
+                                    <img src="{{BASE_URL}}/assets/images/home1.webp"
+                                        class="w-full h-[140px] object-cover mb-3 hover:scale-105 transition">
+                                    <span class="text-sm font-medium group-hover:text-[#c5a47e]">Classic
+                                        Jewelry</span>
+                                </a>
+
+                                <a href="{{BASE_URL}}/index.html" class="group text-center">
+                                    <img src="{{BASE_URL}}/assets/images/home2.webp"
+                                        class="w-full h-[140px] object-cover mb-3 hover:scale-105 transition">
+                                    <span class="text-sm font-medium group-hover:text-[#c5a47e]">Unique
+                                        Jewelry</span>
+                                </a>
+
+                                <a href="{{BASE_URL}}/index.html" class="group text-center">
+                                    <img src="{{BASE_URL}}/assets/images/home3.webp"
+                                        class="w-full h-[140px] object-cover mb-3 hover:scale-105 transition">
+                                    <span class="text-sm font-medium group-hover:text-[#c5a47e]">Modern
+                                        Jewelry</span>
+                                </a>
+
+                                <a href="{{BASE_URL}}/index.html" class="group text-center">
+                                    <img src="{{BASE_URL}}/assets/images/home4.webp"
+                                        class="w-full h-[140px] object-cover mb-3 hover:scale-105 transition">
+                                    <span class="text-sm font-medium group-hover:text-[#c5a47e]">Traditional
+                                        Jewelry</span>
+                                </a>
+
+                                <a href="{{BASE_URL}}/index.html" class="group text-center">
+                                    <img src="{{BASE_URL}}/assets/images/home5.webp"
+                                        class="w-full h-[140px] object-cover mb-3 hover:scale-105 transition">
+                                    <span class="text-sm font-medium group-hover:text-[#c5a47e]">Luxury
+                                        Jewelry</span>
+                                </a>
+
+                                <a href="{{BASE_URL}}/index.html" class="group text-center">
+                                    <img src="{{BASE_URL}}/assets/images/home6.webp"
+                                        class="w-full h-[140px] object-cover mb-3 hover:scale-105 transition">
+                                    <span class="text-sm font-medium group-hover:text-[#c5a47e]">Elegant
+                                        Jewelry</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- SHOP -->
+                <li class="group">
+                    <a href="{{BASE_URL}}/index.html"
+                        class="flex items-center gap-1 hover:text-[#c5a47e] transition-colors font-medium">
+                        SHOP
+                        <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                    </a>
+
+                    <!-- Mega Menu -->
+                    <div
+                        class="absolute top-full left-0 w-full bg-white border-t shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+
+                        <!-- Centered Content -->
+                        <div class="max-w-[1400px] mx-auto px-6 py-10 grid grid-cols-5 gap-10">
+
+                            <!-- Column 1 -->
+                            <div class="border-r pr-6">
+                                <h4 class="font-semibold text-[16px] mb-4">Earrings</h4>
+                                <ul class="space-y-3 text-[14px] text-gray-600">
+                                    <li>Blue heavy t-shirt</li>
+                                    <li>Brown sunglasses</li>
+                                    <li>Bucket shoes</li>
+                                    <li>Diamond rashmi ring</li>
+                                    <li>Floral gold bangle</li>
+                                    <li>Glitter diamond ring</li>
+                                </ul>
+                            </div>
+
+                            <!-- Column 2 -->
+                            <div class="border-r pr-6">
+                                <h4 class="font-semibold text-[16px] mb-4">Necklace</h4>
+                                <ul class="space-y-3 text-[14px] text-gray-600">
+                                    <li>Rose gold rings</li>
+                                    <li>Brown sunglasses</li>
+                                    <li>Bucket shoes</li>
+                                    <li>Color print sandal</li>
+                                    <li>Floral gold bangle</li>
+                                    <li>Simple Pearl earrings</li>
+                                </ul>
+                            </div>
+
+                            <!-- Column 3 -->
+                            <div class="border-r pr-6">
+                                <h4 class="font-semibold text-[16px] mb-4">Rings</h4>
+                                <ul class="space-y-3 text-[14px] text-gray-600">
+                                    <li>Blue heavy t-shirt</li>
+                                    <li>Brown sunglasses</li>
+                                    <li>Dark sunglasses</li>
+                                    <li>Half sleev tshirt</li>
+                                    <li>Formal shirt</li>
+                                    <li>Gold nose pin</li>
+                                </ul>
+                            </div>
+
+                            <!-- Column 4 -->
+                            <div class="border-r pr-6">
+                                <h4 class="font-semibold text-[16px] mb-4">Bracelets</h4>
+                                <ul class="space-y-3 text-[14px] text-gray-600">
+                                    <li>Blue heavy t-shirt</li>
+                                    <li>Brown sunglasses</li>
+                                    <li>Formal shoes</li>
+                                    <li>Formal shirt</li>
+                                    <li>Blue heavy t-shirt</li>
+                                    <li>Brown sunglasses</li>
+                                </ul>
+                            </div>
+
+                            <!-- Column 5 -->
+                            <div>
+                                <img src="{{BASE_URL}}/assets/images/shop_banner.webp"
+                                    class="w-full h-full object-cover rounded-md" alt="Shop Banner">
+                            </div>
+
+                        </div>
+                    </div>
+                </li>
+
+                <!-- PRODUCTS -->
+                <li class="group">
+                    <a href="{{BASE_URL}}/pages/product-detail.html"
+                        class="flex items-center gap-1 hover:text-[#c5a47e] transition-colors font-medium">
+                        PRODUCTS
+                        <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                    </a>
+
+                    <!-- Mega Menu -->
+                    <div
+                        class="absolute top-full left-0 w-full bg-white border-t shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+
+                        <!-- Centered Content -->
+                        <div class="max-w-[1400px] mx-auto px-6 py-10 grid grid-cols-5 gap-10">
+
+                            <!-- Column 1 -->
+                            <div class="border-r pr-6">
+                                <h4 class="font-semibold text-[16px] mb-4 text-gray-900">Earrings</h4>
+                                <a href="{{BASE_URL}}/pages/product-detail.html">
+                                    <ul class="space-y-3 text-[14px] text-gray-600">
+                                        <li>Blue heavy t-shirt</li>
+                                        <li>Brown sunglasses</li>
+                                        <li>Bucket shoes</li>
+                                        <li>Diamond rashmi ring</li>
+                                        <li>Floral gold bangle</li>
+                                        <li>Glitter diamond ring</li>
+                                    </ul>
+                                </a>
+                            </div>
+
+                            <!-- Column 2 -->
+                            <div class="border-r pr-6">
+                                <h4 class="font-semibold text-[16px] mb-4 text-gray-900">Bracelets</h4>
+                                <a href="{{BASE_URL}}/pages/product-detail.html">
+                                    <ul class="space-y-3 text-[14px] text-gray-600">
+                                        <li>Blue heavy t-shirt</li>
+                                        <li>Brown sunglasses</li>
+                                        <li>Formal shoes</li>
+                                        <li>Formal shirt</li>
+                                        <li>Blue heavy t-shirt</li>
+                                        <li>Brown sunglasses</li>
+                                    </ul>
+                                </a>
+                            </div>
+
+                            <!-- Column 3 -->
+                            <div class="border-r pr-6">
+                                <h4 class="font-semibold text-[16px] mb-4 text-gray-900">Necklace</h4>
+                                <a href="{{BASE_URL}}/pages/product-detail.html">
+                                    <ul class="space-y-3 text-[14px] text-gray-600">
+                                        <li>Rose gold rings</li>
+                                        <li>Brown sunglasses</li>
+                                        <li>Bucket shoes</li>
+                                        <li>Color print sandal</li>
+                                        <li>Floral gold bangle</li>
+                                        <li>Simple Pearl earrings</li>
+                                    </ul>
+                                </a>
+                            </div>
+
+                            <!-- Column 4 -->
+                            <div class="border-r pr-6">
+                                <h4 class="font-semibold text-[16px] mb-4 text-gray-900">Rings</h4>
+                                <a href="{{BASE_URL}}/pages/product-detail.html">
+                                    <ul class="space-y-3 text-[14px] text-gray-600">
+                                        <li>Blue heavy t-shirt</li>
+                                        <li>Brown sunglasses</li>
+                                        <li>Dark sunglasses</li>
+                                        <li>Half sleev tshirt</li>
+                                        <li>Formal shirt</li>
+                                        <li>Gold nose pin</li>
+                                    </ul>
+                                </a>
+                            </div>
+
+                            <!-- Column 5 (IMAGE) -->
+                            <div class="flex flex-col items-center text-center">
+                                <div class="border border-gray-100 p-4 rounded-md">
+                                    <img src="{{BASE_URL}}/assets/images/product-2.webp"
+                                        class="w-full h-[150px] object-contain" alt="Featured Product">
+                                </div>
+                                <p class="mt-4 text-sm font-bold text-accent">$22.00</p>
+                                <p class="text-xs text-gray-400 line-through">$40.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- BLOG -->
+                <li class="relative group">
+                    <a href="{{BASE_URL}}/pages/blog.html"
+                        class="flex items-center gap-1 hover:text-[#c5a47e] transition-colors">
+                        BLOG
+                    </a>
+                </li>
+
+                <!-- PAGES -->
+                <li class="relative group">
+                    <a href="{{BASE_URL}}/index.html"
+                        class="flex items-center gap-1 hover:text-[#c5a47e] transition-colors">
+                        PAGES
+                        <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                    </a>
+                </li>
+
+            </ul>
+
+            <!-- Right Button -->
+            <div class="flex items-center">
+                <a href="{{BASE_URL}}/index.html"
+                    class="flex items-center gap-2 text-[12px] font-semibold tracking-luxury ">
+
+                    <i class="fa-solid fa-house text-sm"></i>
+                    <span>FREE TRY AT HOME</span>
+                </a>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+<!-- MAIN HEADER -->
+<header class="main-header w-full border-b border-gray-200">
+
+    <!-- Top Bar -->
+    <div class="header-top bg-white border-b border-black/5">
+        <div class="max-w-[1400px] mx-auto px-4 md:px-6 py-5 
+                    flex items-center justify-between">
+
+            <!-- Left: Logo -->
+            <div class="flex items-center">
+                <a href="{{BASE_URL}}/index.html">
+                    <img src="{{BASE_URL}}/assets/images/logo.webp" alt="Logo" class="h-6 ml-2 mt-2 object-contain">
+                </a>
+            </div>
+
+            <!-- Center: Text -->
+            <div class="hidden md:block text-[14px] text-gray-600 text-center">
+                Free UK standard delivery on all orders.
+            </div>
+
+            <!-- Right Section -->
+            <div class="flex items-center gap-6">
+
+                <!-- Search -->
+                <div class="search-container hidden md:flex items-center border border-gray-200 
+                            rounded-full px-4 py-1.5 bg-gray-50 w-[260px]">
+                    <input type="text" placeholder="Search product..."
+                        class="bg-transparent outline-none text-sm w-full border-none focus:border-b-gold">
+                    <i class="fa-solid fa-magnifying-glass text-gray-500"></i>
+                </div>
+
+                <!-- Icons -->
+                <div class="flex items-center gap-6 text-gray-700">
+
+                    <!-- User -->
+                    <a href="{{BASE_URL}}/pages/login.html" class="hover:text-black transition">
+                        <i data-lucide="user-plus" class="w-5 h-5"></i>
+                    </a>
+
+                    <!-- Wishlist -->
+                    <a href="{{BASE_URL}}/pages/whishlist.html"
+                        class="flex items-center gap-1 hover:text-black transition">
+                        <i data-lucide="heart" class="w-5 h-5"></i>
+                        <span id="wishlist-count" class="text-sm">(0)</span>
+                    </a>
+
+                    <!-- Cart -->
+                    <button id="cart-btn" class="flex items-center gap-1 hover:text-black transition relative">
+                        <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                        <span id="cart-count" class="text-sm">(0)</span>
+                    </button>
+
+                </div>
+
+                <script>
+                    lucide.createIcons();
+                </script>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Navbar -->
+<nav class="w-full bg-white border-b border-gray-200 relative">
+    <div class="max-w-[1400px] mx-auto px-4 md:px-6 py-4 
+                flex items-center justify-between">
+
+        <!-- Mobile Menu Button (Extreme Left) -->
+        <button
+            class="mobile-menu-toggle max-[1019px]:flex hidden text-2xl text-gray-700 z-[2001] transition-all duration-300">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Left: Phone -->
+        <div class="hidden md:flex items-center gap-2 text-sm text-gray-700">
+            <i class="fa-solid fa-phone text-[#c5a47e]"></i>
+            <span class="font-medium">(220) 123 456 7890</span>
+        </div>
+
+        <!-- Center Menu -->
+        <ul class="hidden min-[1020px]:flex items-center gap-10 
+                   text-[13px] font-semibold tracking-[1px] text-gray-800">
+
+            <li class="group">
+                <a href="{{BASE_URL}}/index.html"
+                    class="flex items-center gap-1 hover:text-[#c5a47e] transition-colors">
+                    HOME
+                    <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                </a>
+
+                <!-- FULL WIDTH Mega Menu -->
+                <div class="absolute left-1/2 -translate-x-1/2 w-screen top-full bg-white shadow-xl 
+                            opacity-0 invisible group-hover:opacity-100 
+                            group-hover:visible transition-all duration-300 z-50 py-8 overflow-hidden">
+
+                    <!-- Inner Container (important for alignment) -->
+                    <div class="max-w-[1400px] mx-auto px-6">
+                        <div class="grid grid-cols-6 gap-8">
+
+                            <!-- Item -->
+                            <a href="{{BASE_URL}}/index.html" class="group text-center">
+                                <img src="{{BASE_URL}}/assets/images/home1.webp"
+                                    class="w-full h-[140px] object-cover mb-3 hover:scale-105 transition">
+                                <span class="text-sm font-medium group-hover:text-[#c5a47e]">Classic Jewelry</span>
+                            </a>
+
+                            <a href="{{BASE_URL}}/index.html" class="group text-center">
+                                <img src="{{BASE_URL}}/assets/images/home2.webp"
+                                    class="w-full h-[140px] object-cover mb-3 hover:scale-105 transition">
+                                <span class="text-sm font-medium group-hover:text-[#c5a47e]">Unique Jewelry</span>
+                            </a>
+
+                            <a href="{{BASE_URL}}/index.html" class="group text-center">
+                                <img src="{{BASE_URL}}/assets/images/home3.webp"
+                                    class="w-full h-[140px] object-cover mb-3 hover:scale-105 transition">
+                                <span class="text-sm font-medium group-hover:text-[#c5a47e]">Modern Jewelry</span>
+                            </a>
+
+                            <a href="{{BASE_URL}}/index.html" class="group text-center">
+                                <img src="{{BASE_URL}}/assets/images/home4.webp"
+                                    class="w-full h-[140px] object-cover mb-3 hover:scale-105 transition">
+                                <span class="text-sm font-medium group-hover:text-[#c5a47e]">Traditional
+                                    Jewelry</span>
+                            </a>
+
+                            <a href="{{BASE_URL}}/index.html" class="group text-center">
+                                <img src="{{BASE_URL}}/assets/images/home5.webp"
+                                    class="w-full h-[140px] object-cover mb-3 hover:scale-105 transition">
+                                <span class="text-sm font-medium group-hover:text-[#c5a47e]">Luxury Jewelry</span>
+                            </a>
+
+                            <a href="{{BASE_URL}}/index.html" class="group text-center">
+                                <img src="{{BASE_URL}}/assets/images/home6.webp"
+                                    class="w-full h-[140px] object-cover mb-3 hover:scale-105 transition">
+                                <span class="text-sm font-medium group-hover:text-[#c5a47e]">Elegant Jewelry</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <!-- SHOP -->
+            <li class="group">
+                <a href="{{BASE_URL}}/index.html"
+                    class="flex items-center gap-1 hover:text-[#c5a47e] transition-colors font-medium">
+                    SHOP
+                    <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                </a>
+
+                <!-- Mega Menu -->
+                <div class="absolute top-full left-0 w-full 
+                        bg-white border-t shadow-lg
+                        opacity-0 invisible group-hover:opacity-100 group-hover:visible
+                        transition-all duration-300 z-50">
+
+                    <!-- Centered Content -->
+                    <div class="max-w-[1400px] mx-auto px-6 py-10 grid grid-cols-5 gap-10">
+
+                        <!-- Column 1 -->
+                        <div class="border-r pr-6">
+                            <h4 class="font-semibold text-[16px] mb-4">Earrings</h4>
+                            <a href="{{BASE_URL}}/pages/collection.html"><ul class="space-y-3 text-[14px] text-gray-600">
+                                <li>Blue heavy t-shirt</li>
+                                <li>Brown sunglasses</li>
+                                <li>Bucket shoes</li>
+                                <li>Diamond rashmi ring</li>
+                                <li>Floral gold bangle</li>
+                                <li>Glitter diamond ring</li>
+                            </ul></a>
+                        </div>
+
+                        <!-- Column 2 -->
+                        <div class="border-r pr-6">
+                            <h4 class="font-semibold text-[16px] mb-4">Necklace</h4>
+                            <a href="{{BASE_URL}}/pages/collection.html"><ul class="space-y-3 text-[14px] text-gray-600">
+                                <li>Rose gold rings</li>
+                                <li>Brown sunglasses</li>
+                                <li>Bucket shoes</li>
+                                <li>Color print sandal</li>
+                                <li>Floral gold bangle</li>
+                                <li>Simple Pearl earrings</li>
+                            </ul></a>
+                        </div>
+
+                        <!-- Column 3 -->
+                        <div class="border-r pr-6">
+                            <h4 class="font-semibold text-[16px] mb-4">Rings</h4>
+                            <a href="{{BASE_URL}}/pages/collection.html"><ul class="space-y-3 text-[14px] text-gray-600">
+                                <li>Blue heavy t-shirt</li>
+                                <li>Brown sunglasses</li>
+                                <li>Dark sunglasses</li>
+                                <li>Half sleev tshirt</li>
+                                <li>Formal shirt</li>
+                                <li>Gold nose pin</li>
+                            </ul></a>
+                        </div>
+
+                        <!-- Column 4 -->
+                        <div class="border-r pr-6">
+                            <h4 class="font-semibold text-[16px] mb-4">Bracelets</h4>
+                            <a href="{{BASE_URL}}/pages/collection.html"><ul class="space-y-3 text-[14px] text-gray-600">
+                                <li>Blue heavy t-shirt</li>
+                                <li>Brown sunglasses</li>
+                                <li>Formal shoes</li>
+                                <li>Formal shirt</li>
+                                <li>Blue heavy t-shirt</li>
+                                <li>Brown sunglasses</li>
+                            </ul></a>
+                        </div>
+
+                        <!-- Column 5 -->
+                        <div>
+                            <img src="{{BASE_URL}}/assets/images/shop_banner.webp"
+                                class="w-full h-full object-cover rounded-md" alt="Shop Banner">
+                        </div>
+
+                    </div>
+                </div>
+            </li>
+
+                <li class="group">
+                    <a href="{{BASE_URL}}/pages/product-detail.html"
+                        class="flex items-center gap-1 hover:text-[#c5a47e] transition-colors font-medium">
+                        PRODUCTS
+                        <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                    </a>
+
+                    <!-- Mega Menu -->
+                    <div
+                        class="absolute top-full left-0 w-full bg-white border-t shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+
+                        <!-- Centered Content -->
+                        <div class="max-w-[1400px] mx-auto px-6 py-10 grid grid-cols-5 gap-10">
+
+                            <!-- Column 1 -->
+                            <div class="border-r border-gray-200 pr-6">
+                                <h4 class="font-semibold text-dark mb-4">Earrings</h4>
+                                <a href="{{BASE_URL}}/pages/product-detail.html">
+                                    <ul class="space-y-3 text-sm text-gray-500">
+                                        <li>Blue heavy t-shirt</li>
+                                        <li>Brown sunglasses</li>
+                                        <li>Bucket shoes</li>
+                                        <li>Iamond rashmi ring</li>
+                                        <li>Floral gold bangle</li>
+                                        <li>Glitter diamond ring</li>
+                                    </ul>
+                                </a>
+                            </div>
+
+                            <!-- Column 2 -->
+                            <div class="border-r border-gray-200 pr-6">
+                                <h4 class="font-semibold text-dark mb-4">Bracelets</h4>
+                                <a href="{{BASE_URL}}/pages/product-detail.html">
+                                    <ul class="space-y-3 text-sm text-gray-500">
+                                        <li>Blue heavy t-shirt</li>
+                                        <li>Brown sunglasses</li>
+                                        <li>Formal shoes</li>
+                                        <li>Formal shirt</li>
+                                        <li>Blue heavy t-shirt</li>
+                                        <li>Brown sunglasses</li>
+                                    </ul>
+                                </a>
+                            </div>
+
+                            <!-- Column 3 -->
+                            <div class="border-r border-gray-200 pr-6">
+                                <h4 class="font-semibold text-dark mb-4">Necklace</h4>
+                                <a href="{{BASE_URL}}/pages/product-detail.html">
+                                    <ul class="space-y-3 text-sm text-gray-500">
+                                        <li>Rose gold rings</li>
+                                        <li>Brown sunglasses</li>
+                                        <li>Bucket shoes</li>
+                                        <li>Color print sandal</li>
+                                        <li>Floral gold bangle</li>
+                                        <li>Simple Pearl earrings</li>
+                                    </ul>
+                                </a>
+                            </div>
+
+                            <!-- Column 4 -->
+                            <div class="border-r border-gray-200 pr-6">
+                                <h4 class="font-semibold text-dark mb-4">Rings</h4>
+                                <a href="{{BASE_URL}}/pages/product-detail.html">
+                                    <ul class="space-y-3 text-sm text-gray-500">
+                                        <li>Blue heavy t-shirt</li>
+                                        <li>Brown sunglasses</li>
+                                        <li>Dark sunglasses</li>
+                                        <li>Half sleev tshirt</li>
+                                        <li>Formal shirt</li>
+                                        <li>Gold nose pin</li>
+                                    </ul>
+                                </a>
+                            </div>
+
+                            <!-- Column 5 (IMAGE) -->
+                            <div class="flex flex-col items-center text-center">
+                                <div class="border border-gray-100 p-4 rounded-md">
+                                    <img src="{{BASE_URL}}/assets/images/product-2.webp"
+                                        class="w-full h-[150px] object-contain" alt="Featured Product">
+                                </div>
+                                <p class="mt-4 text-sm font-bold text-accent">$22.00</p>
+                                <p class="text-xs text-gray-400 line-through">$40.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+            <!-- BLOG -->
+            <li class="relative group">
+                <a href="{{BASE_URL}}/pages/blog.html"
+                    class="flex items-center gap-1 hover:text-[#c5a47e] transition-colors">
+                    BLOG
+                </a>
+            </li>
+
+            <!-- PAGES -->
+            <li class="relative group">
+                <a href="{{BASE_URL}}/index.html"
+                    class="flex items-center gap-1 hover:text-[#c5a47e] transition-colors">
+                    PAGES
+                    <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                </a>
+
+                <div class="absolute left-0 top-full mt-5 w-44 bg-white shadow-lg 
+                            opacity-0 invisible group-hover:opacity-100 
+                            group-hover:visible transition-all duration-300 z-50">
+
+                    <a href="{{BASE_URL}}/pages/aboutus.html" class="block px-4 py-2 text-sm hover:bg-gray-100">About
+                        Us</a>
+                    <a href="{{BASE_URL}}/pages/contact.html"
+                        class="block px-4 py-2 text-sm hover:bg-gray-100">Contact</a>
+                    <a href="{{BASE_URL}}/pages/faq.html" class="block px-4 py-2 text-sm hover:bg-gray-100">FAQ</a>
+                    <a href="{{BASE_URL}}/pages/privacy-policy.html"
+                        class="block px-4 py-2 text-sm hover:bg-gray-100">Privacy
+                        Policy</a>
+                    <a href="{{BASE_URL}}/pages/privacy-policy.html"
+                        class="block px-4 py-2 text-sm hover:bg-gray-100">Refund
+                        Policy</a>
+                    <a href="{{BASE_URL}}/index.html" class="block px-4 py-2 text-sm hover:bg-gray-100">Store
+                        Location</a>
+                    <a href="{{BASE_URL}}/index.html" class="block px-4 py-2 text-sm hover:bg-gray-100">Shipping &
+                        Return</a>
+                    <a href="{{BASE_URL}}/index.html" class="block px-4 py-2 text-sm hover:bg-gray-100">Terns &
+                        Conditions</a>
+                </div>
+            </li>
+
+        </ul>
+
+        <!-- Right Button -->
+        <div class="flex items-center">
+            <a href="{{BASE_URL}}/index.html"
+                class="flex items-center gap-2 text-[12px] font-semibold tracking-luxury ">
+
+                <i class="fa-solid fa-house text-sm"></i>
+                <span>FREE TRY AT HOME</span>
+            </a>
+        </div>
+
+    </div>
+</nav>
+</header>
+
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu-overlay"
+    class="fixed inset-0 bg-black/40 z-[1999] opacity-0 pointer-events-none transition-opacity duration-300"></div>
+
+<!-- MOBILE MENU SIDEBAR -->
+<div id="mobile-menu"
+    class="fixed top-0 left-0 bottom-0 z-[2000] bg-white -translate-x-full w-[80%] max-w-[400px] min-[1020px]:hidden transition-transform duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] shadow-2xl">
+    <div class="flex flex-col h-full font-sans">
+        <!-- Sidebar Header -->
+        <div class="flex items-center justify-between p-6 border-b border-gray-100">
+            <div class="serif-font font-bold text-2xl tracking-luxury font-serif text-gray-800">JELWO</div>
+            <button id="close-menu-btn" class="text-2xl text-gray-700 hover:text-gold transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Sidebar Content -->
+        <div class="flex-1 overflow-y-auto">
+            <nav class="p-6">
+                <!-- Navigation Items -->
+                <div class="space-y-2">
+                    <!-- Home -->
+                    <div>
+                        <button
+                            class="mobile-dropdown-btn w-full text-left flex justify-between items-center py-4 font-semibold text-gray-800 border-b border-gray-100 tracking-[1px]">
+                            HOME <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-300"></i>
+                        </button>
+                        <div class="hidden bg-gray-50/50 overflow-hidden transition-all duration-300">
+                            <a href="{{BASE_URL}}/index.html"
+                                class="block py-3 px-4 text-sm text-gray-600 hover:text-gold border-b border-gray-100">Classic
+                                Jewelry</a>
+                            <a href="{{BASE_URL}}/index.html"
+                                class="block py-3 px-4 text-sm text-gray-600 hover:text-gold border-b border-gray-100">Unique
+                                Jewelry</a>
+                            <a href="{{BASE_URL}}/index.html"
+                                class="block py-3 px-4 text-sm text-gray-600 hover:text-gold border-b border-gray-100">Modern
+                                Jewelry</a>
+                        </div>
+                    </div>
+
+                    <!-- Shop -->
+                    <div>
+                        <button
+                            class="mobile-dropdown-btn w-full text-left flex justify-between items-center py-4 font-semibold text-gray-800 border-b border-gray-100 tracking-[1px]">
+                            SHOP <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-300"></i>
+                        </button>
+                        <div class="hidden bg-gray-50/50 overflow-hidden transition-all duration-300">
+                            <a href="{{BASE_URL}}/index.html"
+                                class="block py-3 px-4 text-sm text-gray-600 hover:text-gold border-b border-gray-100">Earrings</a>
+                            <a href="{{BASE_URL}}/index.html"
+                                class="block py-3 px-4 text-sm text-gray-600 hover:text-gold border-b border-gray-100">Necklace</a>
+                            <a href="{{BASE_URL}}/index.html"
+                                class="block py-3 px-4 text-sm text-gray-600 hover:text-gold border-b border-gray-100">Rings</a>
+                            <a href="{{BASE_URL}}/index.html"
+                                class="block py-3 px-4 text-sm text-gray-600 hover:text-gold border-b border-gray-100">Bracelets</a>
+                        </div>
+                    </div>
+
+                    <!-- Products -->
+                    <a href="{{BASE_URL}}/pages/product-detail.html"
+                        class="block py-4 font-semibold text-gray-800 border-b border-gray-100 tracking-[1px]">PRODUCTS</a>
+
+                    <!-- Blog -->
+                    <a href="{{BASE_URL}}/pages/blog.html"
+                        class="block py-4 font-semibold text-gray-800 border-b border-gray-100 tracking-[1px]">BLOG</a>
+
+                    <!-- Pages -->
+                    <div>
+                        <button
+                            class="mobile-dropdown-btn w-full text-left flex justify-between items-center py-4 font-semibold text-gray-800 border-b border-gray-100 tracking-[1px]">
+                            PAGES <i class="fa-solid fa-chevron-down text-[10px] transition-transform duration-300"></i>
+                        </button>
+                        <div class="hidden bg-gray-50/50 overflow-hidden transition-all duration-300">
+                            <a href="{{BASE_URL}}/pages/aboutus.html"
+                                class="block py-3 px-4 text-sm text-gray-600 hover:text-gold border-b border-gray-100">About
+                                Us</a>
+                            <a href="{{BASE_URL}}/pages/contact.html"
+                                class="block py-3 px-4 text-sm text-gray-600 hover:text-gold border-b border-gray-100">Contact</a>
+                            <a href="{{BASE_URL}}/pages/faq.html"
+                                class="block py-3 px-4 text-sm text-gray-600 hover:text-gold border-b border-gray-100">FAQ</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Extra Info -->
+                <div class="mt-10 space-y-6">
+                    <div class="flex items-center gap-3 text-gray-600">
+                        <i class="fa-solid fa-phone text-gold"></i>
+                        <span class="text-sm font-medium">(220) 123 456 7890</span>
+                    </div>
+                    <div class="relative">
+                        <input type="text" placeholder="Search product..."
+                            class="w-full bg-gray-50 border border-gray-200 rounded-full py-3 px-5 text-sm outline-none focus:border-gold transition-colors">
+                        <i
+                            class="fa-solid fa-magnifying-glass absolute right-5 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <!-- Sidebar Footer -->
+        <div class="p-6 border-t border-gray-100">
+            <a href="{{BASE_URL}}/index.html"
+                class="block text-center bg-[#1a1a1a] text-white py-4 rounded-full font-bold tracking-luxury text-[11px] uppercase hover:bg-gold transition-all duration-300">
+                FREE TRY AT HOME
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- MOBILE BOTTOM NAV -->
+<div class="mobile-bottom-menu fixed bottom-0 left-0 w-full bg-white border-t shadow-md z-50">
+
+    <div class="flex justify-around items-center py-2 text-xs">
+
+        <a href="index.html" class="flex flex-col items-center">
+            <i class="fa-solid fa-house text-lg mb-1"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="#" class="flex flex-col items-center">
+            <i class="fa-solid fa-magnifying-glass text-lg mb-1"></i>
+            <span>Search</span>
+        </a>
+
+        <a href="../pages/product-detail.html" class="flex flex-col items-center">
+            <i class="fa-solid fa-border-all text-lg mb-1"></i>
+            <span>Shop</span>
+        </a>
+
+        <a href="../pages/whishlist.html" class="flex flex-col items-center relative">
+            <i class="fa-regular fa-heart text-lg mb-1"></i>
+            <span id="mobile-wishlist-count"
+                class="absolute -top-1 -right-1 bg-gold text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full hidden">0</span>
+            <span>Wishlist</span>
+        </a>
+
+        <a href="../pages/login.html" class="flex flex-col items-center">
+            <i class="fa-regular fa-user text-lg mb-1"></i>
+            <span>Account</span>
+        </a>
+
+    </div>
+</div>
+
+<!-- cart section -->
+<!-- Overlay -->
+<div id="cart-overlay"
+    class="fixed inset-0 bg-black/40 z-[2000] hidden opacity-0 transition-opacity duration-300 backdrop-blur-sm"></div>
+
+<!-- Cart Drawer -->
+<div id="cart-drawer"
+    class="fixed top-0 right-0 w-full sm:w-[400px] h-full bg-white z-[2001] translate-x-full transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] flex flex-col shadow-2xl">
+
+    <!-- Header -->
+    <div class="flex justify-between items-center px-6 py-5 border-b border-gray-100">
+        <h2 class="text-xl font-serif font-semibold text-gray-800">My shopping cart</h2>
+        <button id="close-cart" class="text-2xl text-gray-400 hover:text-black transition-colors">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <!-- Free Shipping Progress -->
+    <div class="px-6 py-4 bg-gray-50/50">
+        <div id="shipping-message" class="text-[13px] text-gray-600 mb-3 text-center font-medium">
+            Spend $250.00 more and get free shipping!
+        </div>
+        <div class="relative h-1.5 bg-gray-200 rounded-full overflow-visible mx-2">
+            <div id="shipping-progress" class="absolute top-0 left-0 h-full bg-[#A77F66] transition-all duration-700 rounded-full" style="width: 0%">
+                <div class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-1/2 w-8 h-8 bg-white border-2 border-[#A77F66] rounded-full flex items-center justify-center shadow-md">
+                    <i class="fa-solid fa-truck text-[12px] text-[#A77F66]"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Items & Recommendations (Scrollable Area) -->
+    <div class="flex-1 overflow-y-auto custom-scrollbar flex flex-col">
+        
+        <!-- Cart Items -->
+        <div id="drawer-cart-items" class="px-6 py-4 space-y-6">
+            <!-- Dynamic Content -->
+            <div class="flex flex-col items-center justify-center h-full text-center py-10">
+                <i class="fa-solid fa-bag-shopping text-5xl text-gray-100 mb-4"></i>
+                <p class="text-gray-500 font-medium">Your cart is currently empty.</p>
+                <button onclick="closeCartDrawer()" class="mt-6 px-8 py-3 bg-black text-white rounded-full text-xs font-bold tracking-widest uppercase hover:bg-[#A77F66] transition-all">Continue Shopping</button>
+            </div>
+        </div>
+
+        <!-- Recommendations (Inside scrollable area) -->
+        <div class="px-6 py-8 mt-auto border-t border-gray-100 bg-[#F8F4F1]/50">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-sm font-semibold text-gray-800 uppercase tracking-wider">You might also like</h3>
+                <div class="flex gap-2">
+                    <button class="w-7 h-7 rounded-full border border-gray-200 flex items-center justify-center text-[10px] bg-white hover:bg-black hover:text-white transition shadow-sm"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="w-7 h-7 rounded-full border border-gray-200 flex items-center justify-center text-[10px] bg-white hover:bg-black hover:text-white transition shadow-sm"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+            <div class="flex gap-4 overflow-x-auto no-scrollbar pb-2">
+                <!-- Static Recommendation 1 -->
+                <div class="flex-none w-[260px] flex gap-4 items-center bg-white p-3 rounded-lg border border-gray-100 shadow-sm group cursor-pointer hover:shadow-md transition-shadow">
+                    <div class="w-20 h-20 bg-gray-50 rounded overflow-hidden">
+                        <img src="{{BASE_URL}}/assets/images/product-2.webp" class="w-full h-full object-contain group-hover:scale-110 transition-transform">
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-medium text-gray-800 line-clamp-1 mb-1">Simple Pearl earrings</h4>
+                        <p class="text-sm text-[#A77F66] font-bold">$15.00</p>
+                    </div>
+                </div>
+                <!-- Static Recommendation 2 -->
+                <div class="flex-none w-[260px] flex gap-4 items-center bg-white p-3 rounded-lg border border-gray-100 shadow-sm group cursor-pointer hover:shadow-md transition-shadow">
+                    <div class="w-20 h-20 bg-gray-50 rounded overflow-hidden">
+                        <img src="{{BASE_URL}}/assets/images/product-3.webp" class="w-full h-full object-contain group-hover:scale-110 transition-transform">
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-medium text-gray-800 line-clamp-1 mb-1">Chic diamond ring</h4>
+                        <p class="text-sm text-[#A77F66] font-bold">$22.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer (Fixed at Bottom) -->
+    <div class="px-6 py-6 border-t border-gray-100 bg-white shadow-[0_-10px_30px_rgba(0,0,0,0.03)] mt-auto">
+        <div class="flex justify-between items-center mb-2 group cursor-pointer">
+            <span class="text-sm text-gray-500 font-medium">Order special instructions</span>
+            <i class="fa-solid fa-chevron-down text-[10px] text-gray-400 group-hover:text-black transition"></i>
+        </div>
+        <div class="flex justify-between items-center mb-6 pt-2">
+            <span class="text-lg font-serif font-semibold text-gray-800">Subtotal</span>
+            <span id="drawer-cart-subtotal" class="text-xl font-bold text-gray-900">$0.00</span>
+        </div>
+
+        <p class="text-[11px] text-gray-400 mb-6 text-center italic">
+            Taxes, discounts and shipping calculated at checkout.
+        </p>
+
+        <div class="flex gap-4">
+            <a href="{{BASE_URL}}/pages/cart.html"
+                class="flex-1 text-center bg-white border-2 border-[#A77F66] text-[#A77F66] py-4 rounded-full text-[11px] font-bold tracking-luxury uppercase hover:bg-[#A77F66] hover:text-white transition-all duration-300">
+                VIEW CART
+            </a>
+
+            <button class="flex-1 bg-[#1a1a1a] text-white py-4 rounded-full text-[11px] font-bold tracking-luxury uppercase hover:bg-[#A77F66] transition-all duration-300">
+                CHECKOUT
+            </button>
+        </div>
+    </div>
+</div>

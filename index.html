@@ -1,0 +1,2635 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JELWO | Luxury Jewelry Boutique</title>
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper CSS (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Font Awesome (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="icon" type="image/png" href="assets/images/favicon2.png">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        beige: '#fdfbf7',
+                        gold: '#c5a059',
+                        dark: '#1a1a1a',
+                        lightText: '#666666',
+                        cream: '#f4efea',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    letterSpacing: {
+                        luxury: '2px',
+                    },
+                    boxShadow: {
+                        luxury: '0 10px 20px rgba(197, 160, 89, 0.2)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-slider,
+        .hero-slider .swiper-slide {
+            height: 100vh;
+        }
+    </style>
+</head>
+
+<body class="bg-beige">
+
+    <div id="header"></div>
+
+    <!-- HERO SECTION -->
+    <section class="relative">
+        <div class="swiper hero-slider">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide flex items-center justify-center text-center bg-cover bg-center relative after:content-[''] after:absolute after:top-0 after:left-0 after:w-full after:h-full after:bg-black/5"
+                    style="background-image: url('assets/images/slider-1.webp');">
+                    <div
+                        class="hero-content relative z-10 max-w-[800px] opacity-0 translate-y-[30px] transition-all duration-[0.8s] ease-in-out">
+                        <div
+                            class="badge-round bg-transparent shadow-none flex items-center justify-center mx-auto mb-6">
+                            <img src="assets/images/slider-label.webp" alt="Logo" class="w-24">
+                        </div>
+                        <h1 class="text-5xl md:text-6xl mb-8 leading-tight font-serif">Jewelry is our <br> passion</h1>
+                        <a href="#"
+                            class="btn-luxury bg-[#a77f66] text-white px-10 py-3.5 rounded-full uppercase text-[0.75rem] tracking-luxury transition-all duration-300 inline-block hover:bg-dark hover:-translate-y-0.5 hover:shadow-luxury">SHOP
+                            NOW</a>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide flex items-center justify-center text-center bg-cover bg-center relative after:content-[''] after:absolute after:top-0 after:left-0 after:w-full after:h-full after:bg-black/5"
+                    style="background-image: url('assets/images/slider-2.webp');">
+                    <div
+                        class="hero-content relative z-10 max-w-[800px] opacity-0 translate-y-[30px] transition-all duration-[0.8s] ease-in-out">
+                        <div
+                            class="badge-round bg-transparent shadow-none flex items-center justify-center mx-auto mb-6">
+                            <img src="assets/images/slider-label.webp" alt="Logo" class="w-24">
+                        </div>
+                        <h1 class="text-4xl md:text-7xl mb-8 leading-tight font-serif">Elegance is our <br> Obsession
+                        </h1>
+                        <a href="#"
+                            class="btn-luxury bg-[#a77f66] text-white px-10 py-3.5 rounded-full uppercase text-[0.75rem] tracking-luxury transition-all duration-300 inline-block hover:bg-dark hover:-translate-y-0.5 hover:shadow-luxury">SHOP
+                            NOW</a>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide flex items-center justify-center text-center bg-cover bg-center relative after:content-[''] after:absolute after:top-0 after:left-0 after:w-full after:h-full after:bg-black/5"
+                    style="background-image: url('assets/images/slider-3.webp');">
+                    <div
+                        class="hero-content relative z-10 max-w-[800px] opacity-0 translate-y-[30px] transition-all duration-[0.8s] ease-in-out">
+                        <div
+                            class="badge-round bg-transparent shadow-none flex items-center justify-center mx-auto mb-6">
+                            <img src="assets/images/slider-label.webp" alt="Logo" class="w-24">
+                        </div>
+                        <h1 class="text-4xl md:text-7xl mb-8 leading-tight font-serif">Jewelry made <br> with love</h1>
+                        <a href="#"
+                            class="btn-luxury bg-[#a77f66] text-white px-10 py-3.5 rounded-full uppercase text-[0.75rem] tracking-luxury transition-all duration-300 inline-block hover:bg-dark hover:-translate-y-0.5 hover:shadow-luxury">SHOP
+                            NOW</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="swiper-button-next !w-[35px] !h-[35px] sm:!w-[45px] sm:!h-[45px] md:!w-[50px] md:!h-[50px] lg:!w-[50px] lg:!h-[50px] !bg-white/80 backdrop-blur-[5px] !rounded-full !text-dark after:!text-[0.8rem] sm:after:!text-[1rem] md:after:!text-[1.2rem] after:!font-bold transition-all duration-300 hover:!bg-[#a77f66] hover:!text-white hover:scale-110 !right-[10px] sm:!right-[20px] lg:!right-[30px]">
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+
+            <div class="swiper-button-prev !w-[35px] !h-[35px] sm:!w-[45px] sm:!h-[45px] md:!w-[50px] md:!h-[50px] lg:!w-[50px] lg:!h-[50px] !bg-white/80 backdrop-blur-[5px] !rounded-full !text-dark after:!text-[0.8rem] sm:after:!text-[1rem] md:after:!text-[1.2rem] after:!font-bold transition-all duration-300 hover:!bg-[#a77f66] hover:!text-white hover:scale-110 !left-[10px] sm:!left-[20px] lg:!left-[30px]">
+                <i class="fa-solid fa-arrow-left"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMOTION BANNERS SECTION -->
+    <section class="py-10 md:py-12 bg-white">
+        <div class="max-w-[1400px] mx-auto px-4 md:px-6 lg:px-8">
+
+            <!-- Offer Pill -->
+            <div class="flex justify-center mb-10 md:mb-16">
+                <div
+                    class="bg-[#f4efea] px-8 md:px-16 py-4 rounded-full shadow-[0_4px_20px_rgba(0,0,0,0.03)] text-center border border-black/5">
+                    <p class="text-[11px] md:text-[13px] font-semibold tracking-[2px] text-gray-800 uppercase">
+                        DIAMONDS FOR EVERY EXCUSE 1500+ DESIGNS UNDER
+                        <span class="ml-2 px-3 py-[5px] text-[11px] md:text-[12px] font-semibold 
+                                rounded-full animate-badgeBlink">
+                            $200
+                        </span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Banners Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8">
+
+                <!-- Banner 1: Left -->
+                <div class="relative h-[400px] md:h-[500px] overflow-hidden group">
+                    <div class="absolute inset-0 bg-cover bg-center transition-transform duration-[1.5s] ease-out group-hover:scale-110"
+                        style="background-image: url('assets/images/banner-1.webp');">
+                    </div>
+                    <!-- Content (Aligned Right) -->
+                    <div class="relative h-full flex flex-col justify-center items-end p-8 md:p-16 text-right">
+                        <span
+                            class="text-[11px] md:text-[12px] tracking-[4px] text-gray-500 font-medium mb-3 uppercase">Get
+                            a 30% discount</span>
+                        <h2 class="text-3xl md:text-5xl font-serif text-gray-900 mb-8 leading-tight">Exquisite <br>
+                            collection</h2>
+                        <a href="#"
+                            class="bg-[#a77f66] text-white px-10 py-3.5 rounded-full text-[11px] font-bold tracking-[2px] uppercase transition-all duration-300 hover:bg-dark hover:-translate-y-1 hover:shadow-xl">
+                            SHOP NOW
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Banner 2: Right -->
+                <div class="relative h-[400px] md:h-[500px] overflow-hidden group">
+                    <div class="absolute inset-0 bg-cover bg-center transition-transform duration-[1.5s] ease-out group-hover:scale-110"
+                        style="background-image: url('assets/images/banner-2.webp');">
+                    </div>
+                    <!-- Content (Aligned Left) -->
+                    <div class="relative h-full flex flex-col justify-center items-start p-8 md:p-16 text-left">
+                        <span
+                            class="text-[11px] md:text-[12px] tracking-[4px] text-gray-500 font-medium mb-3 uppercase">20%
+                            off on wastage</span>
+                        <h2 class="text-3xl md:text-5xl font-serif text-gray-900 mb-8 leading-tight">Diamond <br>
+                            necklace</h2>
+                        <a href="#"
+                            class="bg-[#a77f66] text-white px-10 py-3.5 rounded-full text-[11px] font-bold tracking-[2px] uppercase transition-all duration-300 hover:bg-dark hover:-translate-y-1 hover:shadow-xl">
+                            SHOP NOW
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES SECTION -->
+    <section class="pb-12 bg-beige overflow-hidden bg-[#ffffff]">
+        <div class="max-w-[1400px] mx-auto px-4 md:px-8">
+            <div id="category-slider-container" class="relative overflow-hidden">
+                <h1 class="text-center text-3xl md:text-4xl font-serif text-gray-800 mb-8 md:mb-10">Popular Categories</h1>
+                <div id="category-track" class="flex transition-transform duration-[1000ms] ease-in-out gap-4 md:gap-6">
+
+                    <!-- Category Card 1 -->
+                    <div class="category-card flex-none w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] 
+                                group cursor-pointer relative overflow-hidden h-[300px] md:h-[450px]">
+
+                        <!-- Background Image -->
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-110"
+                            style="background-image: url('assets/images/cate-1.webp');"></div>
+
+                        <!-- White Overlay on Hover -->
+                        <div class="absolute inset-0 bg-white/0 group-hover:bg-white/20 transition-all duration-500">
+                        </div>
+
+                        <!-- Bottom Center White Box -->
+                        <div class="absolute bottom-6 left-1/2 -translate-x-1/2 w-[85%] 
+                                bg-white p-6 text-center
+                                transition-all duration-500 group-hover:translate-y-[-5px]">
+
+                            <p class="text-[12px] text-gray-500 tracking-wide">12+ ITEMS</p>
+
+                            <h3 class="text-[26px] font-semibold text-gray-800 uppercase tracking-[2px] mt-1">
+                                Rings
+                            </h3>
+
+                            <button class="mt-3 px-4 py-2 text-[12px] uppercase tracking-wide 
+                                bg-transparent text-black rounded-full border-b border-[#a77f66]">
+                                Shop Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Category Card 1 -->
+                    <div class="category-card flex-none w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] 
+                                group cursor-pointer relative overflow-hidden h-[300px] md:h-[450px]">
+
+                        <!-- Background Image -->
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-110"
+                            style="background-image: url('assets/images/cate-2.webp');"></div>
+
+                        <!-- White Overlay on Hover -->
+                        <div class="absolute inset-0 bg-white/0 group-hover:bg-white/20 transition-all duration-500">
+                        </div>
+
+                        <!-- Bottom Center White Box -->
+                        <div class="absolute bottom-6 left-1/2 -translate-x-1/2 w-[85%] 
+                                bg-white p-6 text-center
+                                transition-all duration-500 group-hover:translate-y-[-5px]">
+
+                            <p class="text-[12px] text-gray-500 tracking-wide">12+ ITEMS</p>
+
+                            <h3 class="text-[26px] font-semibold text-gray-800 uppercase tracking-[2px] mt-1">
+                                Earrings
+                            </h3>
+
+                            <button class="mt-3 px-4 py-2 text-[12px] uppercase tracking-wide 
+                                bg-transparent text-black rounded-full border-b border-[#a77f66]">
+                                Shop Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Category 3 -->
+                    <div class="category-card flex-none w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] 
+                                group cursor-pointer relative overflow-hidden h-[300px] md:h-[450px]">
+
+                        <!-- Background Image -->
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-110"
+                            style="background-image: url('assets/images/cate-3.webp');"></div>
+
+                        <!-- White Overlay on Hover -->
+                        <div class="absolute inset-0 bg-white/0 group-hover:bg-white/20 transition-all duration-500">
+                        </div>
+
+                        <!-- Bottom Center White Box -->
+                        <div class="absolute bottom-6 left-1/2 -translate-x-1/2 w-[85%] 
+                                bg-white p-6 text-center
+                                transition-all duration-500 group-hover:translate-y-[-5px]">
+
+                            <p class="text-[12px] text-gray-500 tracking-wide">12+ ITEMS</p>
+
+                            <h3 class="text-[26px] font-semibold text-gray-800 uppercase tracking-[2px] mt-1">
+                                Bracelets
+                            </h3>
+
+                            <button class="mt-3 px-4 py-2 text-[12px] uppercase tracking-wide 
+                                bg-transparent text-black rounded-full border-b border-[#a77f66]">
+                                Shop Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Category 4 -->
+                    <div class="category-card flex-none w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] 
+                                group cursor-pointer relative overflow-hidden h-[300px] md:h-[450px]">
+
+                        <!-- Background Image -->
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-110"
+                            style="background-image: url('assets/images/cate-4.webp');"></div>
+
+                        <!-- White Overlay on Hover -->
+                        <div class="absolute inset-0 bg-white/0 group-hover:bg-white/20 transition-all duration-500">
+                        </div>
+
+                        <!-- Bottom Center White Box -->
+                        <div class="absolute bottom-6 left-1/2 -translate-x-1/2 w-[85%] 
+                                bg-white p-6 text-center
+                                transition-all duration-500 group-hover:translate-y-[-5px]">
+
+                            <p class="text-[12px] text-gray-500 tracking-wide">12+ ITEMS</p>
+
+                            <h3 class="text-[26px] font-semibold text-gray-800 uppercase tracking-[2px] mt-1">
+                                Necklaces
+                            </h3>
+
+                            <button class="mt-3 px-4 py-2 text-[12px] uppercase tracking-wide 
+                                bg-transparent text-black rounded-full border-b border-[#a77f66]">
+                                Shop Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="bg-white border-y">
+        <div class="max-w-[1400px] mx-auto px-10 sm:px-6 lg:px-8 py-6">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Item -->
+                <div
+                    class="flex flex-col sm:flex-row items-center sm:items-start gap-3 sm:gap-4 text-center sm:text-left group cursor-pointer">
+
+                    <div class="flip-icon">
+                        <i class="fa-solid fa-truck text-2xl sm:text-3xl text-[#a77f66]"></i>
+                    </div>
+
+                    <div>
+                        <p class="font-semibold text-gray-800 text-sm sm:text-base md:text-lg">
+                            Free shipping
+                        </p>
+                        <p class="text-xs sm:text-sm text-gray-500">
+                            Free shipping all order
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Item -->
+                <div
+                    class="flex flex-col sm:flex-row items-center sm:items-start gap-3 sm:gap-4 text-center sm:text-left group cursor-pointer">
+
+                    <div class="flip-icon">
+                        <i class="fa-solid fa-headset text-2xl sm:text-3xl text-[#a77f66]"></i>
+                    </div>
+
+                    <div>
+                        <p class="font-semibold text-gray-800 text-sm sm:text-base md:text-lg">
+                            Quality support
+                        </p>
+                        <p class="text-xs sm:text-sm text-gray-500">
+                            Contact us anytime
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Item -->
+                <div
+                    class="flex flex-col sm:flex-row items-center sm:items-start gap-3 sm:gap-4 text-center sm:text-left group cursor-pointer">
+
+                    <div class="flip-icon">
+                        <i class="fa-solid fa-rotate-left text-2xl sm:text-3xl text-[#a77f66]"></i>
+                    </div>
+
+                    <div>
+                        <p class="font-semibold text-gray-800 text-sm sm:text-base md:text-lg">
+                            Money return
+                        </p>
+                        <p class="text-xs sm:text-sm text-gray-500">
+                            30 days free return
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Item -->
+                <div
+                    class="flex flex-col sm:flex-row items-center sm:items-start gap-3 sm:gap-4 text-center sm:text-left group cursor-pointer">
+
+                    <div class="flip-icon">
+                        <i class="fa-solid fa-shield-halved text-2xl sm:text-3xl text-[#a77f66]"></i>
+                    </div>
+
+                    <div>
+                        <p class="font-semibold text-gray-800 text-sm sm:text-base md:text-lg">
+                            Secured payment
+                        </p>
+                        <p class="text-xs sm:text-sm text-gray-500">
+                            Payment cards accepted
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW JEWELRY SECTION -->
+    <section class="bg-white py-10 md:py-12 overflow-hidden">
+        <div class="max-w-[1400px] mx-auto px-4 md:px-8">
+
+            <!-- Section Title -->
+            <h2 class="text-center text-3xl md:text-5xl font-serif text-gray-900 mb-8 md:mb-10">
+                New jewelrys
+            </h2>
+
+            <!-- Slider Wrapper -->
+            <div id="new-jewelry-slider" class="relative group overflow-hidden">
+                <!-- Track -->
+                <div id="productSlider"
+                    class="flex overflow-x-auto no-scrollbar scroll-smooth cursor-grab active:cursor-grabbing transition-transform duration-[1000ms] ease-[cubic-bezier(0.4,0,0.2,1)]">
+
+                    <!-- Product Card 1 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="group/card text-center mb-10" 
+                             data-id="1" 
+                             data-name="Simple Perl Earrings" 
+                             data-price="150.00" 
+                             data-old-price="200.00"
+                             data-variant="Gold"
+                             data-image="assets/images/product-1.webp">
+
+                            <!-- Image Wrapper -->
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+
+                                <!-- Discount Badge -->
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">
+                                    25% OFF
+                                </span>
+
+                                <!-- Product Image -->
+                                <img src="assets/images/product-1.webp"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+
+                                <!-- Hover Overlay -->
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/80 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="wishlist-btn w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Timer (NO width change) -->
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3">
+                                    <span class="block text-sm font-bold days">00</span>
+                                    <span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3">
+                                    <span class="block text-sm font-bold hours">00</span>
+                                    <span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3">
+                                    <span class="block text-sm font-bold minutes">00</span>
+                                    <span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3">
+                                    <span class="block text-sm font-bold seconds">00</span>
+                                    <span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10"
+                             data-id="2"
+                             data-name="Wedding Set"
+                             data-price="150.00"
+                             data-old-price="250.00"
+                             data-variant="Gold"
+                             data-image="assets/images/product-2.webp">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">45%
+                                    OFF</span>
+                                <img src="assets/images/product-2.webp" alt="Wedding Set"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="wishlist-btn w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10"
+                             data-id="3"
+                             data-name="Classic Bracelet"
+                             data-price="120.00"
+                             data-image="assets/images/product-3.webp">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">33%
+                                    OFF</span>
+                                <img src="assets/images/product-3.webp" alt="Bracelet"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="wishlist-btn w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10"
+                             data-id="4"
+                             data-name="Golden Earrings"
+                             data-price="180.00"
+                             data-image="assets/images/product-4.webp">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">50%
+                                    OFF</span>
+                                <img src="assets/images/product-4.webp" alt="Earrings"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="wishlist-btn w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 5 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10"
+                             data-id="5"
+                             data-name="Luxury Watch"
+                             data-price="250.00"
+                             data-image="assets/images/product-5.webp">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">35%
+                                    OFF</span>
+                                <img src="assets/images/product-5.webp" alt="Watch"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="wishlist-btn w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 6 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10"
+                             data-id="6"
+                             data-name="Diamond Pendant"
+                             data-price="320.00"
+                             data-image="assets/images/poduct-6.webp">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">40%
+                                    OFF</span>
+                                <img src="assets/images/poduct-6.webp" alt="Pendant"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="wishlist-btn w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 7 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10"
+                             data-id="7"
+                             data-name="Classic Bangles"
+                             data-price="95.00"
+                             data-image="assets/images/product-7.webp">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">30%
+                                    OFF</span>
+                                <img src="assets/images/product-7.webp" alt="Bangles"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="wishlist-btn w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 8 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10"
+                             data-id="8"
+                             data-name="Wedding Jewelry Set"
+                             data-price="450.00"
+                             data-image="assets/images/product-8.webp">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">25%
+                                    OFF</span>
+                                <img src="assets/images/product-8.webp" alt="Wedding Set"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center mt-6">
+                <button
+                    class="px-8 py-3 bg-[#a77f66] rounded-full text-[#ffffff] hover:bg-black hover:text-white transition-all duration-600 font-medium">
+                    View Collection
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- video section -->
+    <section class="w-full py-10 md:py-12 bg-white">
+        <div class="max-w-[1400px] mx-auto px-4">
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+                <!-- LEFT SECTION -->
+                <div class="lg:col-span-2">
+
+                    <!-- IMAGE -->
+                    <div class="relative overflow-hidden h-[280px] sm:h-[320px] md:h-[400px] lg:h-[450px]">
+                        <img src="assets/images/banner-3.webp" class="absolute inset-0 w-full h-full object-cover"
+                            alt="Banner">
+
+                        <!-- OVERLAY CONTENT (ONLY ≥ md) -->
+                        <div class="hidden md:flex absolute inset-0 items-center">
+                            <div class="ml-auto w-[60%] lg:w-[50%] px-10 lg:px-16">
+                                <h2 class="text-3xl lg:text-[44px] font-serif text-gray-800 leading-tight mb-4">
+                                    Unleash your <br> inner shine
+                                </h2>
+
+                                <p class="text-gray-600 text-base max-w-md mb-6 leading-relaxed">
+                                    It is a long established fact that a reader will be distracted by
+                                    the readable content of a page when looking at its layout.
+                                </p>
+
+                                <button
+                                    class="bg-[#a77f66] text-white px-7 py-3 rounded-full text-sm tracking-wide hover:bg-[#8e6b55] transition">
+                                    SHOP NOW
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MOBILE CONTENT (< md ≈ 768px, close to 765px) -->
+                    <div class="md:hidden mt-5 text-center px-2">
+                        <h2 class="text-2xl font-serif text-gray-800 leading-tight mb-3">
+                            Unleash your inner shine
+                        </h2>
+
+                        <p class="text-gray-600 text-sm mb-4 leading-relaxed">
+                            It is a long established fact that a reader will be distracted by
+                            the readable content of a page when looking at its layout.
+                        </p>
+
+                        <button
+                            class="bg-[#a77f66] text-white px-6 py-2.5 rounded-full text-sm tracking-wide hover:bg-[#8e6b55] transition">
+                            SHOP NOW
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT (VIDEO SAME) -->
+                <div class="relative overflow-hidden h-[280px] sm:h-[320px] md:h-[400px] lg:h-[450px]">
+
+                    <img src="assets/images/video-banner.webp" class="w-full h-full object-cover" alt="Video">
+
+                    <div class="absolute inset-0 bg-black/10 hover:bg-black/20 transition"></div>
+
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="relative flex items-center justify-center cursor-pointer" id="playBtn">
+
+                            <span
+                                class="absolute w-16 sm:w-20 h-16 sm:h-20 bg-white/40 rounded-full animate-ping"></span>
+                            <span class="absolute w-12 sm:w-16 h-12 sm:h-16 bg-white/60 rounded-full"></span>
+
+                            <div
+                                class="relative w-10 sm:w-12 md:w-14 h-10 sm:h-12 md:h-14 bg-white rounded-full flex items-center justify-center shadow-md hover:scale-110 transition">
+                                <i class="fa-solid fa-play text-[#a77f66] text-xs sm:text-sm ml-1"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending products SECTION -->
+    <section class="bg-white py-10 md:py-12 overflow-hidden">
+        <div class="max-w-[1400px] mx-auto px-4 md:px-8">
+
+            <!-- Section Title -->
+            <h2 class="text-center text-3xl md:text-5xl font-serif text-gray-900 mb-8 md:mb-10">
+                Trending Products
+            </h2>
+
+            <!-- Slider Wrapper -->
+            <div id="new-jewelry-slider" class="relative group overflow-hidden">
+                <!-- Track -->
+                <div id="productSlider"
+                    class="flex overflow-x-auto no-scrollbar scroll-smooth cursor-grab active:cursor-grabbing transition-transform duration-[1000ms] ease-[cubic-bezier(0.4,0,0.2,1)]">
+
+                    <!-- Product Card 1 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="group/card text-center mb-10"
+                             data-id="9"
+                             data-name="Luxury Gold Watch"
+                             data-price="250.00"
+                             data-image="assets/images/product-5.webp">
+
+                            <!-- Image Wrapper -->
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+
+                                <!-- Discount Badge -->
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">
+                                    25% OFF
+                                </span>
+
+                                <!-- Product Image -->
+                                <img src="assets/images/product-5.webp"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+
+                                <!-- Hover Overlay -->
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/80 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Timer (NO width change) -->
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3">
+                                    <span class="block text-sm font-bold days">00</span>
+                                    <span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3">
+                                    <span class="block text-sm font-bold hours">00</span>
+                                    <span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3">
+                                    <span class="block text-sm font-bold minutes">00</span>
+                                    <span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3">
+                                    <span class="block text-sm font-bold seconds">00</span>
+                                    <span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10"
+                             data-id="10"
+                             data-name="Premium Wedding Set"
+                             data-price="350.00"
+                             data-image="assets/images/product-7.webp">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">45%
+                                    OFF</span>
+                                <img src="assets/images/product-7.webp" alt="Wedding Set"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10"
+                             data-id="11"
+                             data-name="Elegant Pearl Set"
+                             data-price="190.00"
+                             data-image="assets/images/product-8.webp">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">33%
+                                    OFF</span>
+                                <img src="assets/images/product-8.webp" alt="Bracelet"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10"
+                             data-id="12"
+                             data-name="Crystal Earrings"
+                             data-price="80.00"
+                             data-image="assets/images/product-9.webp">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">50%
+                                    OFF</span>
+                                <img src="assets/images/product-9.webp" alt="Earrings"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 5 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">35%
+                                    OFF</span>
+                                <img src="assets/images/product-1.webp" alt="Watch"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 6 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">40%
+                                    OFF</span>
+                                <img src="assets/images/product-2.webp" alt="Pendant"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 7 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">30%
+                                    OFF</span>
+                                <img src="assets/images/product-3.webp" alt="Bangles"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 8 -->
+                    <div class="w-full sm:w-1/2 lg:w-1/4 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative group/card text-center mb-10">
+                            <div class="bg-[#F8F8F8] p-8 md:p-12 relative overflow-hidden transition-all duration-500">
+                                <span
+                                    class="absolute top-4 left-4 bg-[#3CB371] text-white text-[10px] font-bold px-2 py-1 rounded-sm z-10 shadow-sm">25%
+                                    OFF</span>
+                                <img src="assets/images/product-4.webp" alt="Wedding Set"
+                                    class="w-full h-[220px] object-contain transition-transform duration-700 group-hover/card:scale-110">
+                                <div
+                                    class="absolute inset-0 bg-[#BB9D8A]/60 opacity-0 group-hover/card:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-heart text-lg"></i>
+                                    </button>
+                                    <button
+                                        class="w-12 h-12 rounded-full border-2 border-white text-white flex items-center justify-center hover:bg-white hover:text-[#BB9D8A] transition-all duration-300 transform scale-75 group-hover/card:scale-100">
+                                        <i class="fa-regular fa-eye text-lg"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div
+                                class="countdown-timer mt-[-28px] relative z-20 bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)] inline-flex divide-x divide-gray-100 py-3 px-5 text-center rounded-sm">
+                                <div class="px-3"><span class="block text-sm font-bold days">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Day</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold hours">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Hrs</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold minutes">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Min</span>
+                                </div>
+                                <div class="px-3"><span class="block text-sm font-bold seconds">00</span><span
+                                        class="text-[9px] uppercase tracking-wider text-gray-400 font-semibold">Sec</span>
+                                </div>
+                            </div>
+                            <!-- DETAILS (DEFAULT) -->
+                            <div class="mt-8 px-2 relative h-[110px]">
+
+                                <div
+                                    class="absolute inset-0 transition-all duration-300 group-hover/card:opacity-0 group-hover/card:-translate-y-2">
+                                    <p class="text-[10px] tracking-[3px] text-gray-400 uppercase mb-2 font-bold">JEWELRY
+                                    </p>
+
+                                    <h3
+                                        class="text-[17px] text-gray-800 font-medium hover:text-[#BB9D8A] transition-colors cursor-pointer mb-3 leading-snug">
+                                        Simple Perl Earrings
+                                    </h3>
+
+                                    <div class="flex items-center justify-center gap-3">
+                                        <span class="text-sm text-gray-300 line-through font-light">$200.00</span>
+                                        <span class="text-lg text-[#a77f66] font-semibold">$150.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- HOVER CART UI -->
+                                <div
+                                    class="absolute inset-0 opacity-0 translate-y-3 transition-all duration-300 
+                                        group-hover/card:opacity-100 group-hover/card:translate-y-0 flex flex-col items-center justify-center gap-2">
+
+                                    <!-- Row: Dropdown + Quantity -->
+                                    <div class="flex items-center gap-3">
+
+                                        <!-- Color Dropdown -->
+                                        <select class="border border-gray-300 text-sm px-4 py-2 focus:outline-none">
+                                            <option>Gold</option>
+                                            <option>Silver</option>
+                                            <option>Brown</option>
+                                        </select>
+
+                                        <!-- Quantity -->
+                                        <div class="flex items-center border border-gray-300 px-4 py-2">
+                                            <button class="px-2 text-sm">-</button>
+                                            <span class="px-2 text-sm qty-val">1</span>
+                                            <button class="px-2 text-sm">+</button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Add to Cart Button -->
+                                    <button class="add-to-cart-btn text-[#BB9D8A] text-lg underline hover:text-black transition">
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center mt-6">
+                <button
+                    class="px-8 py-3 bg-[#a77f66] rounded-full text-[#ffffff] hover:bg-black hover:text-white transition-all duration-600 font-medium">
+                    View Collection
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- HAPPY CUSTOMER SECTION -->
+    <section class="py-10 md:py-12 bg-[#ffffff] overflow-hidden">
+        <div class="max-w-[1400px] mx-auto px-4 md:px-8">
+            <h2 class="text-center text-3xl md:text-5xl font-serif text-gray-900 mb-8 md:mb-10">Happy customer</h2>
+
+            <div id="testimonial-slider-container" class="relative group">
+                <!-- Slider Track -->
+                <div id="testimonial-track" class="flex transition-transform duration-500 ease-out">
+
+                    <!-- Card 1 -->
+                    <div class="testimonial-card flex-shrink-0 w-full md:w-1/2 px-3 md:px-4">
+                        <div class="bg-white p-8 md:p-12 rounded-sm transition-all duration-500 relative">
+                            <div class="flex items-center gap-2 mb-6">
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="text-xs text-gray-400 font-medium">(4.0 Reviews)</span>
+                            </div>
+                            <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-10 italic">
+                                "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco laboris nisi ut aliquip ex ea consequat."
+                            </p>
+                            <div class="border-t border-gray-100 pt-10 flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <img src="assets/images/user2.avif"
+                                        class="w-14 h-14 md:w-16 md:h-16 rounded-full object-cover border-2 border-[#F8F4F1]"
+                                        alt="Kristen brown">
+                                    <div>
+                                        <h4 class="font-bold text-gray-900 text-lg">Kristen brown</h4>
+                                        <p class="text-[11px] text-gray-400 uppercase tracking-[2px]">Company ceo</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-quote-right text-4xl md:text-6xl text-[#a77f66]"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="testimonial-card flex-shrink-0 w-full md:w-1/2 px-3 md:px-4">
+                        <div class="bg-white p-8 md:p-12 rounded-sm transition-all duration-500 relative">
+                            <div class="flex items-center gap-2 mb-6">
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="text-xs text-gray-400 font-medium">(4.0 Reviews)</span>
+                            </div>
+                            <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-10 italic">
+                                "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco laboris nisi ut aliquip ex ea consequat."
+                            </p>
+                            <div class="border-t border-gray-100 pt-10 flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <img src="assets/images/user1.webp"
+                                        class="w-14 h-14 md:w-16 md:h-16 rounded-full object-cover border-2 border-[#F8F4F1]"
+                                        alt="Michael smith">
+                                    <div>
+                                        <h4 class="font-bold text-gray-900 text-lg">Cryston Waston</h4>
+                                        <p class="text-[11px] text-gray-400 uppercase tracking-[2px]">Customer</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-quote-right text-4xl md:text-6xl text-[#A77F66]"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 (Cloned/Extra) -->
+                    <div class="testimonial-card flex-shrink-0 w-full md:w-1/2 px-3 md:px-4">
+                        <div class="bg-white p-8 md:p-12 rounded-sm transition-all duration-500 relative">
+                            <div class="flex items-center gap-2 mb-6">
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="text-xs text-gray-400 font-medium">(4.0 Reviews)</span>
+                            </div>
+                            <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-10 italic">
+                                "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco laboris nisi ut aliquip ex ea consequat."
+                            </p>
+                            <div class="border-t border-gray-100 pt-10 flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <img src="assets/images/user3.webp"
+                                        class="w-14 h-14 md:w-16 md:h-16 rounded-full object-cover border-2 border-[#F8F4F1]"
+                                        alt="Kristen brown">
+                                    <div>
+                                        <h4 class="font-bold text-gray-900 text-lg">Kristen brown</h4>
+                                        <p class="text-[11px] text-gray-400 uppercase tracking-[2px]">Company ceo</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-quote-right text-4xl md:text-6xl text-[#A77F66]"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 (Cloned/Extra) -->
+                    <div class="testimonial-card flex-shrink-0 w-full md:w-1/2 px-3 md:px-4">
+                        <div class="bg-white p-8 md:p-12 rounded-sm transition-all duration-500 relative">
+                            <div class="flex items-center gap-2 mb-6">
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="text-xs text-gray-400 font-medium">(4.0 Reviews)</span>
+                            </div>
+                            <p class="text-gray-500 text-sm md:text-base leading-relaxed mb-10 italic">
+                                "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco laboris nisi ut aliquip ex ea consequat."
+                            </p>
+                            <div class="border-t border-gray-100 pt-10 flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <img src="assets/images/user4.avif"
+                                        class="w-14 h-14 md:w-16 md:h-16 rounded-full object-cover border-2 border-[#F8F4F1]"
+                                        alt="Michael smith">
+                                    <div>
+                                        <h4 class="font-bold text-gray-900 text-lg">Michael smith</h4>
+                                        <p class="text-[11px] text-gray-400 uppercase tracking-[2px]">Customer</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-quote-right text-4xl md:text-6xl text-[#A77F66]"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JEWELRY NEWS SECTION -->
+    <section class="py-10 md:py-12 bg-white">
+        <div class="max-w-[1400px] mx-auto px-4 md:px-8">
+            <h2 class="text-center text-3xl md:text-5xl font-serif text-gray-900 mb-8 md:mb-10">Jewelry news</h2>
+
+            <div class="relative group">
+                <!-- Blog slider container -->
+                <div id="blog-track" class="flex overflow-x-auto no-scrollbar scroll-smooth snap-x snap-mandatory gap-6 md:gap-8">
+
+                    <!-- Blog Item 1 -->
+                    <div class="group/blog cursor-pointer w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-21.34px)] flex-shrink-0 snap-start">
+                        <!-- Image -->
+                        <div class="relative overflow-hidden mb-6 aspect-[4/3]">
+                            <img src="assets/images/blog4.webp"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover/blog:scale-110"
+                                alt="News">
+                            <div class="absolute inset-0 bg-black/0 group-hover/blog:bg-black/40 transition-all duration-500"></div>
+                            <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover/blog:opacity-100 transition-all duration-500">
+                                <div class="bg-white w-12 h-12 rounded-full flex items-center justify-center shadow-md">
+                                    <i class="fa-solid fa-arrow-right text-black text-sm"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Meta -->
+                        <div class="flex items-center gap-4 text-[10px] md:text-[11px] font-bold tracking-[2px] text-[#A77F66] uppercase mb-3">
+                            <span>April 19, 2026</span>
+                            <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
+                            <span>0 Comments</span>
+                        </div>
+                        <!-- Title -->
+                        <h3 class="text-xl md:text-2xl font-serif text-gray-900 mb-3 group-hover/blog:text-[#A77F66] transition-colors leading-tight">
+                            Exquisite collection of the finest gold pieces
+                        </h3>
+                        <!-- Text -->
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2 md:line-clamp-3">
+                            Discovery the secret of luxury and elegance with our curated selection.
+                        </p>
+                        <!-- Read More Button -->
+                        <div class="flex justify-center">
+                            <button class="relative flex items-center justify-center text-sm font-semibold text-[#ffffff] bg-[#A77F66] px-8 py-4 rounded-full hover:bg-black hover:text-white transition-colors duration-300">
+                                READ MORE
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Blog Item 2 -->
+                    <div class="group/blog cursor-pointer w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-21.34px)] flex-shrink-0 snap-start">
+                        <!-- Image -->
+                        <div class="relative overflow-hidden mb-6 aspect-[4/3]">
+                            <img src="assets/images/blog2.webp"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover/blog:scale-110"
+                                alt="News">
+                            <div class="absolute inset-0 bg-black/0 group-hover/blog:bg-black/40 transition-all duration-500"></div>
+                            <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover/blog:opacity-100 transition-all duration-500">
+                                <div class="bg-white w-12 h-12 rounded-full flex items-center justify-center shadow-md">
+                                    <i class="fa-solid fa-arrow-right text-black text-sm"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Meta -->
+                        <div class="flex items-center gap-4 text-[10px] md:text-[11px] font-bold tracking-[2px] text-[#A77F66] uppercase mb-3">
+                            <span>April 18, 2026</span>
+                            <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
+                            <span>2 Comments</span>
+                        </div>
+                        <!-- Title -->
+                        <h3 class="text-xl md:text-2xl font-serif text-gray-900 mb-3 group-hover/blog:text-[#A77F66] transition-colors leading-tight">
+                            The art of modern diamond craftsmanship
+                        </h3>
+                        <!-- Text -->
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2 md:line-clamp-3">
+                            Our master jewelers combine traditional techniques with modern design to create timeless.
+                        </p>
+                        <!-- Read More Button -->
+                        <div class="flex justify-center">
+                            <button class="relative flex items-center justify-center text-sm font-semibold text-[#ffffff] bg-[#A77F66] px-8 py-4 rounded-full hover:bg-black hover:text-white transition-colors duration-300">
+                                READ MORE
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Blog Item 3 -->
+                    <div class="group/blog cursor-pointer w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-21.34px)] flex-shrink-0 snap-start">
+                        <!-- Image -->
+                        <div class="relative overflow-hidden mb-6 aspect-[4/3]">
+                            <img src="assets/images/blog3.webp"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover/blog:scale-110"
+                                alt="News">
+                            <div class="absolute inset-0 bg-black/0 group-hover/blog:bg-black/40 transition-all duration-500"></div>
+                            <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover/blog:opacity-100 transition-all duration-500">
+                                <div class="bg-white w-12 h-12 rounded-full flex items-center justify-center shadow-md">
+                                    <i class="fa-solid fa-arrow-right text-black text-sm"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Meta -->
+                        <div class="flex items-center gap-4 text-[10px] md:text-[11px] font-bold tracking-[2px] text-[#A77F66] uppercase mb-3">
+                            <span>April 17, 2026</span>
+                            <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
+                            <span>5 Comments</span>
+                        </div>
+                        <!-- Title -->
+                        <h3 class="text-xl md:text-2xl font-serif text-gray-900 mb-3 group-hover/blog:text-[#A77F66] transition-colors leading-tight">
+                            Exquisite collection of the finest gold pieces
+                        </h3>
+                        <!-- Text -->
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2 md:line-clamp-3">
+                            Discovery the secret of luxury and elegance with our curated selection.
+                        </p>
+                        <!-- Read More Button -->
+                        <div class="flex justify-center">
+                            <button class="relative flex items-center justify-center text-sm font-semibold text-[#ffffff] bg-[#A77F66] px-8 py-4 rounded-full hover:bg-black hover:text-white transition-colors duration-300">
+                                READ MORE
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Blog Item 4 -->
+                    <div class="group/blog cursor-pointer w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-21.34px)] flex-shrink-0 snap-start">
+                        <!-- Image -->
+                        <div class="relative overflow-hidden mb-6 aspect-[4/3]">
+                            <img src="assets/images/blog4.webp"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover/blog:scale-110"
+                                alt="News">
+                            <div class="absolute inset-0 bg-black/0 group-hover/blog:bg-black/40 transition-all duration-500"></div>
+                            <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover/blog:opacity-100 transition-all duration-500">
+                                <div class="bg-white w-12 h-12 rounded-full flex items-center justify-center shadow-md">
+                                    <i class="fa-solid fa-arrow-right text-black text-sm"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Meta -->
+                        <div class="flex items-center gap-4 text-[10px] md:text-[11px] font-bold tracking-[2px] text-[#A77F66] uppercase mb-3">
+                            <span>April 17, 2026</span>
+                            <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
+                            <span>5 Comments</span>
+                        </div>
+                        <!-- Title -->
+                        <h3 class="text-xl md:text-2xl font-serif text-gray-900 mb-3 group-hover/blog:text-[#A77F66] transition-colors leading-tight">
+                            Exquisite collection of the finest gold pieces
+                        </h3>
+                        <!-- Text -->
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2 md:line-clamp-3">
+                            Discovery the secret of luxury and elegance with our curated selection.
+                        </p>
+                        <!-- Read More Button -->
+                        <div class="flex justify-center">
+                            <button class="relative flex items-center justify-center text-sm font-semibold text-[#ffffff] bg-[#A77F66] px-8 py-4 rounded-full hover:bg-black hover:text-white transition-colors duration-300">
+                                READ MORE
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Blog Item 5-->
+                    <div class="group/blog cursor-pointer w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-21.34px)] flex-shrink-0 snap-start">
+                        <!-- Image -->
+                        <div class="relative overflow-hidden mb-6 aspect-[4/3]">
+                            <img src="assets/images/blog5.webp"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover/blog:scale-110"
+                                alt="News">
+                            <div class="absolute inset-0 bg-black/0 group-hover/blog:bg-black/40 transition-all duration-500"></div>
+                            <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover/blog:opacity-100 transition-all duration-500">
+                                <div class="bg-white w-12 h-12 rounded-full flex items-center justify-center shadow-md">
+                                    <i class="fa-solid fa-arrow-right text-black text-sm"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Meta -->
+                        <div class="flex items-center gap-4 text-[10px] md:text-[11px] font-bold tracking-[2px] text-[#A77F66] uppercase mb-3">
+                            <span>April 17, 2026</span>
+                            <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
+                            <span>5 Comments</span>
+                        </div>
+                        <!-- Title -->
+                        <h3 class="text-xl md:text-2xl font-serif text-gray-900 mb-3 group-hover/blog:text-[#A77F66] transition-colors leading-tight">
+                            Exquisite collection of the finest gold pieces
+                        </h3>
+                        <!-- Text -->
+                        <p class="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2 md:line-clamp-3">
+                            Discovery the secret of luxury and elegance with our curated selection.
+                        </p>
+                        <!-- Read More Button -->
+                        <div class="flex justify-center">
+                            <button class="relative flex items-center justify-center text-sm font-semibold text-[#ffffff] bg-[#A77F66] px-8 py-4 rounded-full hover:bg-black hover:text-white transition-colors duration-300">
+                                READ MORE
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="flex justify-center items-center gap-6 mt-10 md:mt-12">
+                    <button id="blog-prev" class="w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center hover:bg-[#A77F66] hover:text-white transition-all text-gray-400 bg-white shadow-md">
+                        <i class="fa-solid fa-arrow-left text-sm"></i>
+                    </button>
+                    <button id="blog-next" class="w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center hover:bg-[#A77F66] hover:text-white transition-all text-gray-400 bg-white shadow-md">
+                        <i class="fa-solid fa-arrow-right text-sm"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Slider Script -->
+    <script>
+        (function() {
+            const track = document.getElementById('blog-track');
+            const prevBtn = document.getElementById('blog-prev');
+            const nextBtn = document.getElementById('blog-next');
+            if (!track || !prevBtn || !nextBtn) return;
+
+            nextBtn.addEventListener('click', () => {
+                const firstItem = track.querySelector('div');
+                if (!firstItem) return;
+                const gap = window.innerWidth >= 768 ? 32 : 24; // md:gap-8 (32px) or gap-6 (24px)
+                const itemWidth = firstItem.offsetWidth + gap;
+                track.scrollBy({ left: itemWidth, behavior: 'smooth' });
+            });
+
+            prevBtn.addEventListener('click', () => {
+                const firstItem = track.querySelector('div');
+                if (!firstItem) return;
+                const gap = window.innerWidth >= 768 ? 32 : 24;
+                const itemWidth = firstItem.offsetWidth + gap;
+                track.scrollBy({ left: -itemWidth, behavior: 'smooth' });
+            });
+        })();
+    </script>
+
+    <!-- WATCH & SHOP REELS SECTION -->
+    <section class="py-10 md:py-12 bg-white overflow-hidden">
+        <div class="max-w-[1400px] mx-auto px-4 md:px-6 lg:px-8">
+            <h2 class="text-center text-3xl md:text-5xl font-serif text-gray-900 mb-8 md:mb-10">Watch & Shop Reels</h2>
+
+            <div id="reels-slider-container" class="relative group">
+                <!-- Slider Track -->
+                <div id="reels-track"
+                    class="flex transition-transform duration-500 ease-[cubic-bezier(0.25, 0.1, 0.25, 1)]">
+
+                    <!-- Reel Card 1 -->
+                    <div class="reel-card w-full sm:w-1/2 md:w-1/3 lg:w-1/5 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative aspect-[9/16] overflow-hidden group/reel shadow-xl">
+                            <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+                                <source src="assets/images/video1.mp4" type="video/mp4">
+                            </video>
+                            <!-- Overlay -->
+                            <div
+                                class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
+                                <div class="flex items-center gap-3 mb-4">
+                                    <div
+                                        class="w-12 h-12 bg-white rounded-lg flex items-center justify-center p-1 shadow-lg">
+                                        <img src="assets/images/product-1.webp" class="w-full h-full object-contain"
+                                            alt="Product">
+                                    </div>
+                                    <div class="text-white">
+                                        <h4 class="text-sm font-bold truncate w-24">Chic diamond ring</h4>
+                                        <p class="text-[11px] font-medium opacity-80">$22.00</p>
+                                    </div>
+                                </div>
+                                <button
+                                    class="w-full py-3 bg-[#A77F66] text-white text-[10px] font-bold rounded-full hover:bg-black transition-colors duration-300 uppercase tracking-widest shadow-lg">
+                                    ADD TO CART
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reel Card 2 -->
+                    <div class="reel-card w-full sm:w-1/2 md:w-1/3 lg:w-1/5 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative aspect-[9/16] overflow-hidden group/reel shadow-xl">
+                            <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+                                <source src="assets/images/video2.mp4" type="video/mp4">
+                            </video>
+                            <div
+                                class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
+                                <div class="flex items-center gap-3 mb-4">
+                                    <div
+                                        class="w-12 h-12 bg-white rounded-lg flex items-center justify-center p-1 shadow-lg">
+                                        <img src="assets/images/product-2.webp" class="w-full h-full object-contain"
+                                            alt="Product">
+                                    </div>
+                                    <div class="text-white">
+                                        <h4 class="text-sm font-bold truncate w-24">Flower jhumka</h4>
+                                        <p class="text-[11px] font-medium opacity-80">$18.00</p>
+                                    </div>
+                                </div>
+                                <button
+                                    class="w-full py-3 bg-[#A77F66] text-white text-[10px] font-bold rounded-full hover:bg-black transition-colors duration-300 uppercase tracking-widest shadow-lg">
+                                    ADD TO CART
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reel Card 3 -->
+                    <div class="reel-card w-full sm:w-1/2 md:w-1/3 lg:w-1/5 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative aspect-[9/16] overflow-hidden group/reel shadow-xl">
+                            <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+                                <source src="assets/images/video3.mp4" type="video/mp4">
+                            </video>
+                            <div
+                                class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
+                                <div class="flex items-center gap-3 mb-4">
+                                    <div
+                                        class="w-12 h-12 bg-white rounded-lg flex items-center justify-center p-1 shadow-lg">
+                                        <img src="assets/images/product-3.webp" class="w-full h-full object-contain"
+                                            alt="Product">
+                                    </div>
+                                    <div class="text-white">
+                                        <h4 class="text-sm font-bold truncate w-24">Sherbi ring</h4>
+                                        <p class="text-[11px] font-medium opacity-80">$26.00</p>
+                                    </div>
+                                </div>
+                                <button
+                                    class="w-full py-3 bg-[#A77F66] text-white text-[10px] font-bold rounded-full hover:bg-black transition-colors duration-300 uppercase tracking-widest shadow-lg">
+                                    ADD TO CART
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reel Card 4 -->
+                    <div class="reel-card w-full sm:w-1/2 md:w-1/3 lg:w-1/5 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative aspect-[9/16] overflow-hidden group/reel shadow-xl">
+                            <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+                                <source src="assets/images/video4.mp4" type="video/mp4">
+                            </video>
+                            <div
+                                class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
+                                <div class="flex items-center gap-3 mb-4">
+                                    <div
+                                        class="w-12 h-12 bg-white rounded-lg flex items-center justify-center p-1 shadow-lg">
+                                        <img src="assets/images/product-4.webp" class="w-full h-full object-contain"
+                                            alt="Product">
+                                    </div>
+                                    <div class="text-white">
+                                        <h4 class="text-sm font-bold truncate w-24">Drop gold earrings</h4>
+                                        <p class="text-[11px] font-medium opacity-80">$14.00</p>
+                                    </div>
+                                </div>
+                                <button
+                                    class="w-full py-3 bg-[#A77F66] text-white text-[10px] font-bold rounded-full hover:bg-black transition-colors duration-300 uppercase tracking-widest shadow-lg">
+                                    ADD TO CART
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reel Card 5 -->
+                    <div class="reel-card w-full sm:w-1/2 md:w-1/3 lg:w-1/5 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative aspect-[9/16] overflow-hidden group/reel shadow-xl">
+                            <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+                                <source src="assets/images/video5.mp4" type="video/mp4">
+                            </video>
+                            <div
+                                class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
+                                <div class="flex items-center gap-3 mb-4">
+                                    <div
+                                        class="w-12 h-12 bg-white rounded-lg flex items-center justify-center p-1 shadow-lg">
+                                        <img src="assets/images/product-5.webp" class="w-full h-full object-contain"
+                                            alt="Product">
+                                    </div>
+                                    <div class="text-white">
+                                        <h4 class="text-sm font-bold truncate w-24">Flower pendant</h4>
+                                        <p class="text-[11px] font-medium opacity-80">$22.00</p>
+                                    </div>
+                                </div>
+                                <button
+                                    class="w-full py-3 bg-[#A77F66] text-white text-[10px] font-bold rounded-full hover:bg-black transition-colors duration-300 uppercase tracking-widest shadow-lg">
+                                    ADD TO CART
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reel Card 6 -->
+                    <div class="reel-card w-full sm:w-1/2 md:w-1/3 lg:w-1/5 flex-shrink-0 px-3 md:px-4">
+                        <div class="relative aspect-[9/16] overflow-hidden group/reel shadow-xl">
+                            <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+                                <source src="assets/images/video6.mp4" type="video/mp4">
+                            </video>
+                            <div
+                                class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/80 via-black/20 to-transparent">
+                                <div class="flex items-center gap-3 mb-4">
+                                    <div
+                                        class="w-12 h-12 bg-white rounded-lg flex items-center justify-center p-1 shadow-lg">
+                                        <img src="assets/images/product-7.webp" class="w-full h-full object-contain"
+                                            alt="Product">
+                                    </div>
+                                    <div class="text-white">
+                                        <h4 class="text-sm font-bold truncate w-24">Classic Bracelet</h4>
+                                        <p class="text-[11px] font-medium opacity-80">$45.00</p>
+                                    </div>
+                                </div>
+                                <button
+                                    class="w-full py-3 bg-[#A77F66] text-white text-[10px] font-bold rounded-full hover:bg-black transition-colors duration-300 uppercase tracking-widest shadow-lg">
+                                    ADD TO CART
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="flex justify-center items-center gap-6 mt-12 md:mt-16">
+                    <button id="reel-prev"
+                        class="w-14 h-14 rounded-full border border-gray-200 flex items-center justify-center hover:bg-[#A77F66] hover:text-white transition-all text-gray-400 bg-white shadow-md">
+                        <i class="fa-solid fa-arrow-left text-sm"></i>
+                    </button>
+                    <button id="reel-next"
+                        class="w-14 h-14 rounded-full border border-gray-200 flex items-center justify-center hover:bg-[#A77F66] hover:text-white transition-all text-gray-400 bg-white shadow-md">
+                        <i class="fa-solid fa-arrow-right text-sm"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollTopBtn" class="fixed bottom-6 right-6 w-10 h-10 bg-white text-black shadow-md 
+           flex items-center justify-center opacity-0 invisible 
+           transition-all duration-300 hover:bg-[#c5a47e] hover:text-white z-50">
+
+        <i class="fa-solid fa-arrow-up text-sm"></i>
+    </button>
+
+    <div id="footer"></div>
+
+    <!-- VIDEO MODAL -->
+    <div id="videoModal" class="fixed inset-0 bg-black/90 hidden items-center justify-center z-[999]">
+
+        <!-- Close Button (Top Right) -->
+        <button id="closeVideo" class="absolute top-6 right-6 w-10 h-10 flex items-center justify-center 
+               bg-white/20 hover:bg-white text-white hover:text-black 
+               rounded-full text-xl transition">
+            ✕
+        </button>
+
+        <!-- Video -->
+        <video id="videoPlayer" class="w-[90%] max-w-[900px] shadow-lg" controls>
+            <source src="assets/images/video_play.mp4" type="video/mp4">
+        </video>
+
+    </div>
+
+
+
+    <!-- Swiper JS (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/wishlist.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/include.js"></script>
+    <script>initIncludes('.');</script>
+</body>
+</html>

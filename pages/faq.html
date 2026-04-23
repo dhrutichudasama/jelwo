@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JELWO | Luxury Jewelry Boutique</title>
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper CSS (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Font Awesome (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        beige: '#fdfbf7',
+                        gold: '#c5a059',
+                        dark: '#1a1a1a',
+                        lightText: '#666666',
+                        cream: '#f4efea',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    letterSpacing: {
+                        luxury: '2px',
+                    },
+                    boxShadow: {
+                        luxury: '0 10px 20px rgba(197, 160, 89, 0.2)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-slider,
+        .hero-slider .swiper-slide {
+            height: 100vh;
+        }
+
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <!-- BANNER SECTION -->
+    <section class="relative w-full h-[60px] md:h-[100px] lg:h-[150px] overflow-hidden">
+
+        <!-- Background Image -->
+        <img src="../assets/images/blog-banner.jpg" alt="Blog Banner"
+            class="absolute inset-0 w-full h-full object-cover">
+
+        <!-- Overlay (optional for readability) -->
+        <div class="absolute inset-0 bg-black/30"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 flex flex-col items-center justify-center h-full text-white text-center">
+            <p class="text-sm tracking-widest uppercase opacity-90">Home - FAQ</p>
+            <h1 class="text-3xl md:text-4xl lg:text-5xl font-semibold mt-2">FAQ</h1>
+        </div>
+
+    </section>
+
+    <!-- section1 -->
+    <section class="bg-[#f5f3f1] py-20">
+        <div class="max-w-[1200px] mx-auto px-6 grid md:grid-cols-4 gap-12">
+
+            <!-- LEFT -->
+            <div class="md:col-span-1 border-r pr-8">
+                <h3 class="text-2xl font-semibold mb-8">Questions</h3>
+
+                <ul class="space-y-5 text-base text-gray-600">
+                    <li class="font-semibold text-black">MY ACCOUNT</li>
+                    <li>COMPANY POLICIES</li>
+                    <li>PAYMENT OPTIONS</li>
+                    <li>TERMS & CONDITIONS</li>
+                </ul>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="md:col-span-3">
+
+                <h2 class="text-3xl font-semibold mb-8">Shopping information</h2>
+
+                <div class="space-y-6">
+
+                    <!-- ITEM -->
+                    <!-- HOW DO I KNOW WHAT SIZE I AM? -->
+                    <div class="border-b pb-5">
+                        <button class="faq-btn w-full flex justify-between items-center text-left text-lg font-medium">
+                            HOW DO I KNOW WHAT SIZE I AM?
+                            <span class="faq-icon text-2xl transition-transform duration-300">+</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                            <p class="mt-4 text-sm text-gray-600 max-w-[520px]">
+                                We provide a detailed size guide on every product page to help you choose the perfect
+                                fit.
+                                You can measure your ring or bracelet at home using a printable size chart or compare it
+                                with an existing piece you already own. If you're still unsure, our support team will be
+                                happy to guide you personally to ensure the best possible fit.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- HOW DO I USE A GIFT CARD? -->
+                    <div class="border-b pb-5">
+                        <button class="faq-btn w-full flex justify-between items-center text-left text-lg font-medium">
+                            HOW DO I USE A GIFT CARD?
+                            <span class="faq-icon text-2xl transition-transform duration-300">+</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                            <p class="mt-4 text-sm text-gray-600 max-w-[520px]">
+                                During checkout, simply enter your unique gift card code in the discount field
+                                and click apply. The balance will automatically be deducted from your total amount.
+                                If your purchase exceeds the gift card value, you can pay the remaining amount
+                                using any of our accepted payment methods.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- HOW OFTEN DO YOU RESTOCK ITEMS? -->
+                    <div class="border-b pb-5">
+                        <button class="faq-btn w-full flex justify-between items-center text-left text-lg font-medium">
+                            HOW OFTEN DO YOU RESTOCK ITEMS?
+                            <span class="faq-icon text-2xl transition-transform duration-300">+</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                            <p class="mt-4 text-sm text-gray-600 max-w-[520px]">
+                                We restock our best-selling items frequently based on demand. Limited edition
+                                pieces may not return once sold out, so we recommend subscribing to restock alerts
+                                on the product page. Our collections are updated regularly to keep our designs
+                                fresh and exclusive.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- WHERE ARE YOUR PRODUCTS MADE? -->
+                    <div class="border-b pb-5">
+                        <button class="faq-btn w-full flex justify-between items-center text-left text-lg font-medium">
+                            WHERE ARE YOUR PRODUCTS MADE?
+                            <span class="faq-icon text-2xl transition-transform duration-300">+</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                            <p class="mt-4 text-sm text-gray-600 max-w-[520px]">
+                                Our jewelry is crafted by experienced artisans using ethically sourced materials.
+                                We collaborate with trusted manufacturers who follow strict quality standards
+                                and sustainable production practices. Each piece is carefully inspected before
+                                it reaches our customers.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- CAN I RETURN OR EXCHANGE SOMETHING IN STORE? -->
+                    <div class="border-b pb-5">
+                        <button class="faq-btn w-full flex justify-between items-center text-left text-lg font-medium">
+                            CAN I RETURN OR EXCHANGE SOMETHING IN STORE?
+                            <span class="faq-icon text-2xl transition-transform duration-300">+</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                            <p class="mt-4 text-sm text-gray-600 max-w-[520px]">
+                                Yes, items purchased online can be returned or exchanged at our physical store
+                                within the allowed return period. Please bring your order confirmation email
+                                and ensure the item is unused and in its original packaging.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- HOW DO I GET A SHIPPING LABEL? -->
+                    <div class="border-b pb-5">
+                        <button class="faq-btn w-full flex justify-between items-center text-left text-lg font-medium">
+                            HOW DO I GET A SHIPPING LABEL?
+                            <span class="faq-icon text-2xl transition-transform duration-300">+</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                            <p class="mt-4 text-sm text-gray-600 max-w-[520px]">
+                                After initiating a return request through your account dashboard,
+                                you will receive a prepaid shipping label via email. Print the label,
+                                attach it securely to your package, and drop it at your nearest courier point.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- WHAT DO I DO IF I RECEIVE A DEFECTIVE ITEM? -->
+                    <div class="border-b pb-5">
+                        <button class="faq-btn w-full flex justify-between items-center text-left text-lg font-medium">
+                            WHAT DO I DO IF I RECEIVE A DEFECTIVE ITEM?
+                            <span class="faq-icon text-2xl transition-transform duration-300">+</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                            <p class="mt-4 text-sm text-gray-600 max-w-[520px]">
+                                We sincerely apologize if you receive a defective item. Please contact
+                                our support team within 48 hours of delivery and provide clear photos
+                                of the issue. We will arrange a replacement or refund as quickly as possible.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- HOW MUCH IS SHIPPING AND HOW LONG WILL IT TAKE? -->
+                    <div class="border-b pb-5">
+                        <button class="faq-btn w-full flex justify-between items-center text-left text-lg font-medium">
+                            HOW MUCH IS SHIPPING AND HOW LONG WILL IT TAKE?
+                            <span class="faq-icon text-2xl transition-transform duration-300">+</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                            <p class="mt-4 text-sm text-gray-600 max-w-[520px]">
+                                Shipping costs depend on your location and selected delivery method.
+                                Standard delivery usually takes 3–7 business days, while express options
+                                may arrive within 1–3 days. Exact delivery timelines are shown during checkout.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- HOW LONG WILL IT TAKE TO GET MY PACKAGE? -->
+                    <div class="border-b pb-5">
+                        <button class="faq-btn w-full flex justify-between items-center text-left text-lg font-medium">
+                            HOW LONG WILL IT TAKE TO GET MY PACKAGE?
+                            <span class="faq-icon text-2xl transition-transform duration-300">+</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                            <p class="mt-4 text-sm text-gray-600 max-w-[520px]">
+                                Orders are processed within 24–48 hours after confirmation.
+                                Once shipped, you will receive a tracking number via email
+                                to monitor your delivery in real time.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- BRANDING QUESTION -->
+                    <div class="border-b pb-5">
+                        <button class="faq-btn w-full flex justify-between items-center text-left text-lg font-medium">
+                            BRANDING IS SIMPLY A MORE EFFICIENT WAY TO SELL THINGS?
+                            <span class="faq-icon text-2xl transition-transform duration-300">+</span>
+                        </button>
+                        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                            <p class="mt-4 text-sm text-gray-600 max-w-[520px]">
+                                Branding is not just about selling — it represents identity, trust,
+                                and emotional connection with customers. Strong branding communicates
+                                quality, consistency, and values, which ultimately builds long-term loyalty
+                                rather than short-term transactions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCRIPT -->
+    <script>
+        document.querySelectorAll(".faq-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector(".faq-icon");
+
+                // CLOSE OTHERS (premium behavior)
+                document.querySelectorAll(".faq-content").forEach(item => {
+                    if (item !== content) {
+                        item.style.maxHeight = null;
+                        item.previousElementSibling.querySelector(".faq-icon").textContent = "+";
+                    }
+                });
+
+                // TOGGLE CURRENT
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    icon.textContent = "+";
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                    icon.textContent = "−";
+                }
+            });
+        });
+    </script>
+
+    <div id="footer"></div>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollTopBtn" class="fixed bottom-6 right-6 w-10 h-10 bg-white text-black shadow-md 
+           flex items-center justify-center opacity-0 invisible 
+           transition-all duration-300 hover:bg-[#c5a47e] hover:text-white z-50">
+
+        <i class="fa-solid fa-arrow-up text-sm"></i>
+    </button>
+
+    <!-- Custom Scripts -->
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/include.js"></script>
+    <script>
+        initIncludes('..');
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JELWO | Luxury Jewelry Boutique</title>
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper CSS (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Font Awesome (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        beige: '#fdfbf7',
+                        gold: '#c5a059',
+                        dark: '#1a1a1a',
+                        lightText: '#666666',
+                        cream: '#f4efea',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    letterSpacing: {
+                        luxury: '2px',
+                    },
+                    boxShadow: {
+                        luxury: '0 10px 20px rgba(197, 160, 89, 0.2)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-slider,
+        .hero-slider .swiper-slide {
+            height: 100vh;
+        }
+
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header"></div>
+
+    <!-- BANNER SECTION -->
+    <section class="relative w-full h-[60px] md:h-[100px] lg:h-[150px] overflow-hidden">
+
+        <!-- Background Image -->
+        <img src="../assets/images/blog-banner.jpg" alt="Blog Banner"
+            class="absolute inset-0 w-full h-full object-cover">
+
+        <!-- Overlay (optional for readability) -->
+        <div class="absolute inset-0 bg-black/30"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 flex flex-col items-center justify-center h-full text-white text-center">
+            <p class="text-sm tracking-widest uppercase opacity-90">Home - Privacy Policy</p>
+            <h1 class="text-3xl md:text-4xl lg:text-5xl font-semibold mt-2">Privacy Policy</h1>
+        </div>
+
+    </section>
+
+    <!-- section1 -->
+
+    <section class="bg-[#F8F4F1] py-16">
+        <div class="max-w-[1200px] mx-auto px-6">
+
+            <!-- Heading -->
+            <h2 class="text-3xl md:text-4xl font-semibold mb-12">
+                Privacy Policy
+            </h2>
+
+            <!-- Grid -->
+            <div class="grid md:grid-cols-2 gap-12 text-gray-700">
+
+                <!-- LEFT COLUMN -->
+                <div class="space-y-8">
+
+                    <!-- Info Collection -->
+                    <div>
+                        <h3 class="text-xl font-medium mb-3">Information We Collect</h3>
+                        <p class="text-sm leading-relaxed">
+                            We collect personal information such as your name, email address, phone number,
+                            and shipping details when you place an order or register on our website. This
+                            information helps us process transactions, provide customer support, and improve
+                            your overall shopping experience. We may also collect non-personal data such as
+                            browser type, device information, and browsing behavior to optimize website performance.
+                        </p>
+                    </div>
+
+                    <!-- Use of Info -->
+                    <div>
+                        <h3 class="text-xl font-medium mb-3">How We Use Your Information</h3>
+                        <p class="text-sm leading-relaxed">
+                            Your information is used to process orders, manage your account, and deliver
+                            personalized services. We may use your email to send order updates, promotional
+                            offers, or important notifications related to your purchases. Our goal is to
+                            enhance your experience while ensuring transparency and trust in how your data is handled.
+                        </p>
+                    </div>
+
+                    <!-- Data Protection -->
+                    <div>
+                        <h3 class="text-xl font-medium mb-3">Data Protection</h3>
+                        <p class="text-sm leading-relaxed">
+                            We implement advanced security measures to protect your personal data from
+                            unauthorized access, misuse, or disclosure. All transactions are encrypted
+                            using secure protocols, and sensitive data is stored in protected environments.
+                            While we strive to use commercially acceptable means to protect your information,
+                            no method of transmission over the internet is completely secure.
+                        </p>
+                    </div>
+
+                    <!-- Cookies -->
+                    <div>
+                        <h3 class="text-xl font-medium mb-3">Cookies & Tracking</h3>
+                        <p class="text-sm leading-relaxed">
+                            Our website uses cookies to enhance user experience and analyze site traffic.
+                            Cookies help us remember your preferences and provide a more personalized
+                            browsing experience. You can choose to disable cookies through your browser
+                            settings, but doing so may affect certain functionalities of the website.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT COLUMN -->
+                <div class="space-y-8">
+
+                    <!-- Third Party -->
+                    <div>
+                        <h3 class="text-xl font-medium mb-3">Third-Party Services</h3>
+                        <p class="text-sm leading-relaxed">
+                            We may use trusted third-party services for payment processing, analytics,
+                            and marketing purposes. These third parties have their own privacy policies
+                            and are obligated to protect your information. We ensure that any third-party
+                            service we use complies with industry standards for data protection and security.
+                        </p>
+                    </div>
+
+                    <!-- Sharing Info -->
+                    <div>
+                        <h3 class="text-xl font-medium mb-3">Sharing of Information</h3>
+                        <p class="text-sm leading-relaxed">
+                            We do not sell, trade, or rent your personal information to others. However,
+                            we may share your data with service providers who assist us in operating our
+                            website and conducting our business, as long as they agree to keep this
+                            information confidential. Legal obligations may also require us to disclose information.
+                        </p>
+                    </div>
+
+                    <!-- User Rights -->
+                    <div>
+                        <h3 class="text-xl font-medium mb-3">Your Rights</h3>
+                        <p class="text-sm leading-relaxed">
+                            You have the right to access, update, or delete your personal information at
+                            any time. You may also opt out of receiving promotional communications by
+                            following the unsubscribe instructions included in our emails. We respect
+                            your privacy choices and are committed to honoring your rights.
+                        </p>
+                    </div>
+
+                    <!-- Updates -->
+                    <div>
+                        <h3 class="text-xl font-medium mb-3">Policy Updates</h3>
+                        <p class="text-sm leading-relaxed">
+                            We may update this privacy policy from time to time to reflect changes in
+                            our practices or legal requirements. Any updates will be posted on this page
+                            with a revised effective date. We encourage users to review this policy
+                            periodically to stay informed about how we protect their information.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer"></div>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollTopBtn" class="fixed bottom-6 right-6 w-10 h-10 bg-white text-black shadow-md 
+           flex items-center justify-center opacity-0 invisible 
+           transition-all duration-300 hover:bg-[#c5a47e] hover:text-white z-50">
+
+        <i class="fa-solid fa-arrow-up text-sm"></i>
+    </button>
+
+    <!-- Custom Scripts -->
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/include.js"></script>
+    <script>
+        initIncludes('..');
+    </script>
+</body>
+
+</html>
